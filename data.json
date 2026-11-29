@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T00:29:12.550Z",
+  "generatedAt": "2026-11-29T08:38:26.369Z",
   "chartDate": "2026-11-29",
   "prevDate": "2026-11-22",
   "channel": {
@@ -137,7 +137,7 @@
       "artist": "Tiny Shuj",
       "song": "TERROR",
       "title": "Tiny Shuj - TERROR",
-      "views": 1053,
+      "views": 1054,
       "url": "https://www.youtube.com/watch?v=ZiwMRxTF6vw",
       "thumb": "https://i.ytimg.com/vi/ZiwMRxTF6vw/mqdefault.jpg",
       "publishedText": "8 wrz 2026",
@@ -145,7 +145,7 @@
       "move": 0,
       "peak": 4,
       "weeks": 8,
-      "viewsDelta": 14
+      "viewsDelta": 15
     },
     {
       "pos": 6,
@@ -221,21 +221,21 @@
     },
     {
       "pos": 10,
-      "id": "Vu98RAuH5xk",
+      "id": "lR_vlC8uh8g",
       "isLatest": false,
       "cancelled": false,
-      "artist": "T-Roc",
-      "song": "Plan",
-      "title": "T-Roc - Plan",
-      "views": 530,
-      "url": "https://www.youtube.com/watch?v=Vu98RAuH5xk",
-      "thumb": "https://i.ytimg.com/vi/Vu98RAuH5xk/mqdefault.jpg",
-      "publishedText": "9 wrz 2026",
-      "prevPos": 10,
-      "move": 0,
-      "peak": 6,
-      "weeks": 8,
-      "viewsDelta": 1
+      "artist": "Tyr0ne",
+      "song": "Be Smokin crxBS",
+      "title": "Tyr0ne - Be Smokin crxBS",
+      "views": 531,
+      "url": "https://www.youtube.com/watch?v=lR_vlC8uh8g",
+      "thumb": "https://i.ytimg.com/vi/lR_vlC8uh8g/mqdefault.jpg",
+      "publishedText": "8 wrz 2026",
+      "prevPos": null,
+      "move": "new",
+      "peak": 8,
+      "weeks": 5,
+      "viewsDelta": 2
     }
   ],
   "allTime": [
@@ -247,7 +247,7 @@
       "artist": "TONY LUGO",
       "song": "MAINSTREAM (Aysha, Baby Flamesta, BibbyOG DISS)",
       "title": "TONY LUGO - MAINSTREAM (Aysha, Baby Flamesta, BibbyOG DISS)",
-      "views": 14680,
+      "views": 14683,
       "url": "https://www.youtube.com/watch?v=N6ZIMdfZZmI",
       "thumb": "https://i.ytimg.com/vi/N6ZIMdfZZmI/mqdefault.jpg",
       "publishedText": "8 sie 2024",
@@ -255,7 +255,7 @@
       "move": 0,
       "peak": 1,
       "weeks": 8,
-      "viewsDelta": 33
+      "viewsDelta": 36
     },
     {
       "pos": 2,
@@ -283,7 +283,7 @@
       "artist": "TONY LUGO",
       "song": "BRZYDZI MNIE BRANŻA",
       "title": "TONY LUGO - BRZYDZI MNIE BRANŻA (official video)",
-      "views": 12700,
+      "views": 12702,
       "url": "https://www.youtube.com/watch?v=hI--EHIVO8w",
       "thumb": "https://i.ytimg.com/vi/hI--EHIVO8w/mqdefault.jpg",
       "publishedText": "18 lut 2024",
@@ -291,7 +291,7 @@
       "move": 0,
       "peak": 3,
       "weeks": 8,
-      "viewsDelta": 34
+      "viewsDelta": 36
     },
     {
       "pos": 4,
@@ -301,7 +301,7 @@
       "artist": "TONY LUGO",
       "song": "ONE SHOT ONE KILL (WUJA DISS)",
       "title": "TONY LUGO - ONE SHOT ONE KILL (WUJA DISS)",
-      "views": 11272,
+      "views": 11273,
       "url": "https://www.youtube.com/watch?v=GcFByoqlJgY",
       "thumb": "https://i.ytimg.com/vi/GcFByoqlJgY/mqdefault.jpg",
       "publishedText": "29 sty 2024",
@@ -309,7 +309,7 @@
       "move": 0,
       "peak": 4,
       "weeks": 8,
-      "viewsDelta": 25
+      "viewsDelta": 26
     },
     {
       "pos": 5,
@@ -319,7 +319,7 @@
       "artist": "88Dushane",
       "song": "Slowly Dying",
       "title": "88Dushane - Slowly Dying (Official Cinematic Video)",
-      "views": 10295,
+      "views": 10299,
       "url": "https://www.youtube.com/watch?v=IJXt-qAG-2Q",
       "thumb": "https://i.ytimg.com/vi/IJXt-qAG-2Q/mqdefault.jpg",
       "publishedText": "24 sty 2024",
@@ -327,7 +327,7 @@
       "move": 0,
       "peak": 5,
       "weeks": 8,
-      "viewsDelta": 31
+      "viewsDelta": 35
     },
     {
       "pos": 6,
@@ -355,7 +355,7 @@
       "artist": "BABY FLAMESTA",
       "song": "CRIMINALS & LOCS (FEAT. DG BLUFF) OFFICIAL VIDEO",
       "title": "BABY FLAMESTA - CRIMINALS & LOCS (FEAT. DG BLUFF) OFFICIAL VIDEO",
-      "views": 8537,
+      "views": 8538,
       "url": "https://www.youtube.com/watch?v=A7fYhekJU-I",
       "thumb": "https://i.ytimg.com/vi/A7fYhekJU-I/mqdefault.jpg",
       "publishedText": "23 mar 2024",
@@ -363,7 +363,7 @@
       "move": 0,
       "peak": 7,
       "weeks": 8,
-      "viewsDelta": 17
+      "viewsDelta": 18
     },
     {
       "pos": 8,
@@ -373,7 +373,7 @@
       "artist": "88Dushane",
       "song": "GO GO",
       "title": "88Dushane - GO GO [Oficial Music Video]",
-      "views": 8115,
+      "views": 8116,
       "url": "https://www.youtube.com/watch?v=xRKgD_-BJQs",
       "thumb": "https://i.ytimg.com/vi/xRKgD_-BJQs/mqdefault.jpg",
       "publishedText": "13 paź 2023",
@@ -381,7 +381,7 @@
       "move": 0,
       "peak": 8,
       "weeks": 8,
-      "viewsDelta": 18
+      "viewsDelta": 19
     },
     {
       "pos": 9,
@@ -409,7 +409,7 @@
       "artist": "TONY LUGO",
       "song": "88 (Snapmatic Video)",
       "title": "TONY LUGO - 88 (Snapmatic Video)",
-      "views": 7002,
+      "views": 7003,
       "url": "https://www.youtube.com/watch?v=Pun1oxeNjE8",
       "thumb": "https://i.ytimg.com/vi/Pun1oxeNjE8/mqdefault.jpg",
       "publishedText": "7 lut 2024",
@@ -417,7 +417,7 @@
       "move": 0,
       "peak": 10,
       "weeks": 8,
-      "viewsDelta": 15
+      "viewsDelta": 16
     },
     {
       "pos": 11,
@@ -445,7 +445,7 @@
       "artist": "BABY FLAMESTA",
       "song": "HOOD LOYALTY",
       "title": "BABY FLAMESTA - HOOD LOYALTY",
-      "views": 6945,
+      "views": 6946,
       "url": "https://www.youtube.com/watch?v=6g0B1iUJbLY",
       "thumb": "https://i.ytimg.com/vi/6g0B1iUJbLY/mqdefault.jpg",
       "publishedText": "2 cze 2025",
@@ -453,7 +453,7 @@
       "move": 0,
       "peak": 12,
       "weeks": 8,
-      "viewsDelta": 25
+      "viewsDelta": 26
     },
     {
       "pos": 13,
@@ -607,7 +607,7 @@
       "artist": "88Dushane",
       "song": "PIONKI (PAPA DISS) (DAM CI RÓŻNICĘ)",
       "title": "88Dushane - PIONKI (PAPA DISS) (DAM CI RÓŻNICĘ)",
-      "views": 3924,
+      "views": 3925,
       "url": "https://www.youtube.com/watch?v=OoLXI8k5kYc",
       "thumb": "https://i.ytimg.com/vi/OoLXI8k5kYc/mqdefault.jpg",
       "publishedText": "11 lis 2023",
@@ -615,7 +615,7 @@
       "move": 0,
       "peak": 21,
       "weeks": 8,
-      "viewsDelta": 3
+      "viewsDelta": 4
     },
     {
       "pos": 22,
@@ -661,7 +661,7 @@
       "artist": "WUJA",
       "song": "OVERDOSE",
       "title": "WUJA - OVERDOSE",
-      "views": 3686,
+      "views": 3688,
       "url": "https://www.youtube.com/watch?v=Lap3gXlJk1Q",
       "thumb": "https://i.ytimg.com/vi/Lap3gXlJk1Q/mqdefault.jpg",
       "publishedText": "4 kwi 2024",
@@ -669,7 +669,7 @@
       "move": 0,
       "peak": 24,
       "weeks": 8,
-      "viewsDelta": 1
+      "viewsDelta": 3
     },
     {
       "pos": 25,
@@ -877,7 +877,7 @@
       "artist": "BBBOYS (Belly Franco, Dex, Big T, Don & Rowdy)",
       "song": "Te Quiero Mucho",
       "title": "BBBOYS (Belly Franco, Dex, Big T, Don & Rowdy) - Te Quiero Mucho (Official Music Video)",
-      "views": 2248,
+      "views": 2249,
       "url": "https://www.youtube.com/watch?v=Txsb4t6nBE4",
       "thumb": "https://i.ytimg.com/vi/Txsb4t6nBE4/mqdefault.jpg",
       "publishedText": "30 sty 2026",
@@ -885,7 +885,7 @@
       "move": 0,
       "peak": 36,
       "weeks": 8,
-      "viewsDelta": 10
+      "viewsDelta": 11
     },
     {
       "pos": 37,
@@ -967,7 +967,7 @@
       "artist": "BIBBY OG",
       "song": "KAPITAN ULICY (Feat - Ana)",
       "title": "BIBBY OG - KAPITAN ULICY (Feat - Ana) (Official Music Video)",
-      "views": 1953,
+      "views": 1954,
       "url": "https://www.youtube.com/watch?v=qAzNpFEe6-k",
       "thumb": "https://i.ytimg.com/vi/qAzNpFEe6-k/mqdefault.jpg",
       "publishedText": "15 sty 2024",
@@ -975,7 +975,7 @@
       "move": 0,
       "peak": 41,
       "weeks": 8,
-      "viewsDelta": 3
+      "viewsDelta": 4
     },
     {
       "pos": 42,
@@ -1143,6 +1143,60 @@
   "rising": [
     {
       "pos": 1,
+      "id": "N6ZIMdfZZmI",
+      "isLatest": false,
+      "cancelled": true,
+      "artist": "TONY LUGO",
+      "song": "MAINSTREAM (Aysha, Baby Flamesta, BibbyOG DISS)",
+      "title": "TONY LUGO - MAINSTREAM (Aysha, Baby Flamesta, BibbyOG DISS)",
+      "views": 14683,
+      "url": "https://www.youtube.com/watch?v=N6ZIMdfZZmI",
+      "thumb": "https://i.ytimg.com/vi/N6ZIMdfZZmI/mqdefault.jpg",
+      "publishedText": "8 sie 2024",
+      "prevPos": 3,
+      "move": 2,
+      "peak": 1,
+      "weeks": 5,
+      "viewsDelta": 36
+    },
+    {
+      "pos": 2,
+      "id": "hI--EHIVO8w",
+      "isLatest": false,
+      "cancelled": false,
+      "artist": "TONY LUGO",
+      "song": "BRZYDZI MNIE BRANŻA",
+      "title": "TONY LUGO - BRZYDZI MNIE BRANŻA (official video)",
+      "views": 12702,
+      "url": "https://www.youtube.com/watch?v=hI--EHIVO8w",
+      "thumb": "https://i.ytimg.com/vi/hI--EHIVO8w/mqdefault.jpg",
+      "publishedText": "18 lut 2024",
+      "prevPos": 8,
+      "move": 6,
+      "peak": 2,
+      "weeks": 4,
+      "viewsDelta": 36
+    },
+    {
+      "pos": 3,
+      "id": "IJXt-qAG-2Q",
+      "isLatest": false,
+      "cancelled": false,
+      "artist": "88Dushane",
+      "song": "Slowly Dying",
+      "title": "88Dushane - Slowly Dying (Official Cinematic Video)",
+      "views": 10299,
+      "url": "https://www.youtube.com/watch?v=IJXt-qAG-2Q",
+      "thumb": "https://i.ytimg.com/vi/IJXt-qAG-2Q/mqdefault.jpg",
+      "publishedText": "24 sty 2024",
+      "prevPos": 5,
+      "move": 2,
+      "peak": 3,
+      "weeks": 6,
+      "viewsDelta": 35
+    },
+    {
+      "pos": 4,
       "id": "MQXUotiTsWU",
       "isLatest": false,
       "cancelled": false,
@@ -1154,13 +1208,13 @@
       "thumb": "https://i.ytimg.com/vi/MQXUotiTsWU/mqdefault.jpg",
       "publishedText": "23 wrz 2026",
       "prevPos": 4,
-      "move": 3,
-      "peak": 1,
+      "move": 0,
+      "peak": 2,
       "weeks": 4,
       "viewsDelta": 34
     },
     {
-      "pos": 2,
+      "pos": 5,
       "id": "dXNQgu1agkg",
       "isLatest": false,
       "cancelled": false,
@@ -1172,31 +1226,13 @@
       "thumb": "https://i.ytimg.com/vi/dXNQgu1agkg/mqdefault.jpg",
       "publishedText": "26 kwi 2024",
       "prevPos": 1,
-      "move": -1,
+      "move": -4,
       "peak": 1,
       "weeks": 6,
       "viewsDelta": 34
     },
     {
-      "pos": 3,
-      "id": "hI--EHIVO8w",
-      "isLatest": false,
-      "cancelled": false,
-      "artist": "TONY LUGO",
-      "song": "BRZYDZI MNIE BRANŻA",
-      "title": "TONY LUGO - BRZYDZI MNIE BRANŻA (official video)",
-      "views": 12700,
-      "url": "https://www.youtube.com/watch?v=hI--EHIVO8w",
-      "thumb": "https://i.ytimg.com/vi/hI--EHIVO8w/mqdefault.jpg",
-      "publishedText": "18 lut 2024",
-      "prevPos": 8,
-      "move": 5,
-      "peak": 3,
-      "weeks": 4,
-      "viewsDelta": 34
-    },
-    {
-      "pos": 4,
+      "pos": 6,
       "id": "x2LVQUvEeW4",
       "isLatest": false,
       "cancelled": true,
@@ -1208,46 +1244,10 @@
       "thumb": "https://i.ytimg.com/vi/x2LVQUvEeW4/mqdefault.jpg",
       "publishedText": "10 sie 2024",
       "prevPos": 6,
-      "move": 2,
+      "move": 0,
       "peak": 2,
       "weeks": 4,
       "viewsDelta": 33
-    },
-    {
-      "pos": 5,
-      "id": "N6ZIMdfZZmI",
-      "isLatest": false,
-      "cancelled": true,
-      "artist": "TONY LUGO",
-      "song": "MAINSTREAM (Aysha, Baby Flamesta, BibbyOG DISS)",
-      "title": "TONY LUGO - MAINSTREAM (Aysha, Baby Flamesta, BibbyOG DISS)",
-      "views": 14680,
-      "url": "https://www.youtube.com/watch?v=N6ZIMdfZZmI",
-      "thumb": "https://i.ytimg.com/vi/N6ZIMdfZZmI/mqdefault.jpg",
-      "publishedText": "8 sie 2024",
-      "prevPos": 3,
-      "move": -2,
-      "peak": 1,
-      "weeks": 5,
-      "viewsDelta": 33
-    },
-    {
-      "pos": 6,
-      "id": "IJXt-qAG-2Q",
-      "isLatest": false,
-      "cancelled": false,
-      "artist": "88Dushane",
-      "song": "Slowly Dying",
-      "title": "88Dushane - Slowly Dying (Official Cinematic Video)",
-      "views": 10295,
-      "url": "https://www.youtube.com/watch?v=IJXt-qAG-2Q",
-      "thumb": "https://i.ytimg.com/vi/IJXt-qAG-2Q/mqdefault.jpg",
-      "publishedText": "24 sty 2024",
-      "prevPos": 5,
-      "move": -1,
-      "peak": 3,
-      "weeks": 6,
-      "viewsDelta": 31
     },
     {
       "pos": 7,
@@ -1257,7 +1257,7 @@
       "artist": "BABY FLAMESTA",
       "song": "HOOD LOYALTY",
       "title": "BABY FLAMESTA - HOOD LOYALTY",
-      "views": 6945,
+      "views": 6946,
       "url": "https://www.youtube.com/watch?v=6g0B1iUJbLY",
       "thumb": "https://i.ytimg.com/vi/6g0B1iUJbLY/mqdefault.jpg",
       "publishedText": "2 cze 2025",
@@ -1265,7 +1265,7 @@
       "move": "new",
       "peak": 6,
       "weeks": 3,
-      "viewsDelta": 25
+      "viewsDelta": 26
     },
     {
       "pos": 8,
@@ -1275,7 +1275,7 @@
       "artist": "TONY LUGO",
       "song": "ONE SHOT ONE KILL (WUJA DISS)",
       "title": "TONY LUGO - ONE SHOT ONE KILL (WUJA DISS)",
-      "views": 11272,
+      "views": 11273,
       "url": "https://www.youtube.com/watch?v=GcFByoqlJgY",
       "thumb": "https://i.ytimg.com/vi/GcFByoqlJgY/mqdefault.jpg",
       "publishedText": "29 sty 2024",
@@ -1283,14 +1283,14 @@
       "move": -6,
       "peak": 2,
       "weeks": 7,
-      "viewsDelta": 25
+      "viewsDelta": 26
     }
   ],
   "artists": [
     {
       "pos": 1,
       "name": "88Dushane",
-      "views": 62362,
+      "views": 62368,
       "songs": 11,
       "bestSong": "Slowly Dying",
       "bestArtist": "88Dushane",
@@ -1300,7 +1300,7 @@
     {
       "pos": 2,
       "name": "TONY LUGO",
-      "views": 54142,
+      "views": 54149,
       "songs": 7,
       "bestSong": "MAINSTREAM (Aysha, Baby Flamesta, BibbyOG DISS)",
       "bestArtist": "TONY LUGO",
@@ -1310,7 +1310,7 @@
     {
       "pos": 3,
       "name": "BABY FLAMESTA",
-      "views": 42350,
+      "views": 42352,
       "songs": 8,
       "bestSong": "GANG SHIT NO LAME SHIT",
       "bestArtist": "BABY FLAMESTA x WUJA",
@@ -1320,7 +1320,7 @@
     {
       "pos": 4,
       "name": "WUJA",
-      "views": 31359,
+      "views": 31361,
       "songs": 7,
       "bestSong": "GANG SHIT NO LAME SHIT",
       "bestArtist": "BABY FLAMESTA x WUJA",
@@ -1389,7 +1389,7 @@
     }
   ],
   "totals": {
-    "views": 325145,
+    "views": 325175,
     "songs": 191
   },
   "latest": [
