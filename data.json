@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T17:04:04.627Z",
-  "chartDate": "2026-12-05",
-  "prevDate": "2026-11-28",
+  "generatedAt": "2026-12-05T23:09:16.012Z",
+  "chartDate": "2026-12-06",
+  "prevDate": "2026-11-29",
   "channel": {
     "title": "Pixa Roleplay",
     "url": "https://www.youtube.com/@PixaRoleplay"
@@ -65,7 +65,7 @@
       "artist": "Tiny Shuj",
       "song": "naucz mnie jak kochać",
       "title": "Tiny Shuj - naucz mnie jak kochać",
-      "views": 2485,
+      "views": 2487,
       "url": "https://www.youtube.com/watch?v=ouxZnv13bN8",
       "thumb": "https://i.ytimg.com/vi/ouxZnv13bN8/mqdefault.jpg",
       "publishedText": "12 wrz 2026",
@@ -73,7 +73,7 @@
       "move": 0,
       "peak": 1,
       "weeks": 9,
-      "viewsDelta": 5
+      "viewsDelta": 7
     },
     {
       "pos": 2,
@@ -101,7 +101,7 @@
       "artist": "ISY",
       "song": "ZAZA",
       "title": "ISY - ZAZA",
-      "views": 1201,
+      "views": 1202,
       "url": "https://www.youtube.com/watch?v=MyIL46VKAyM",
       "thumb": "https://i.ytimg.com/vi/MyIL46VKAyM/mqdefault.jpg",
       "publishedText": "19 wrz 2026",
@@ -109,7 +109,7 @@
       "move": 0,
       "peak": 3,
       "weeks": 7,
-      "viewsDelta": 1
+      "viewsDelta": 2
     },
     {
       "pos": 4,
@@ -137,7 +137,7 @@
       "artist": "Tiny Shuj",
       "song": "TERROR",
       "title": "Tiny Shuj - TERROR",
-      "views": 1076,
+      "views": 1077,
       "url": "https://www.youtube.com/watch?v=ZiwMRxTF6vw",
       "thumb": "https://i.ytimg.com/vi/ZiwMRxTF6vw/mqdefault.jpg",
       "publishedText": "8 wrz 2026",
@@ -145,7 +145,7 @@
       "move": 0,
       "peak": 4,
       "weeks": 9,
-      "viewsDelta": 23
+      "viewsDelta": 22
     },
     {
       "pos": 6,
@@ -155,7 +155,7 @@
       "artist": "TINY SHUJ SWANFACE",
       "song": "ciągle nam mało",
       "title": "TINY SHUJ SWANFACE - ciągle nam mało",
-      "views": 844,
+      "views": 846,
       "url": "https://www.youtube.com/watch?v=MQXUotiTsWU",
       "thumb": "https://i.ytimg.com/vi/MQXUotiTsWU/mqdefault.jpg",
       "publishedText": "23 wrz 2026",
@@ -163,7 +163,7 @@
       "move": 0,
       "peak": 6,
       "weeks": 7,
-      "viewsDelta": 26
+      "viewsDelta": 28
     },
     {
       "pos": 7,
@@ -173,7 +173,7 @@
       "artist": "txnyuchkiechkaser",
       "song": "KMS",
       "title": "txnyuchkiechkaser - KMS",
-      "views": 780,
+      "views": 782,
       "url": "https://www.youtube.com/watch?v=K_PxyMNSgo4",
       "thumb": "https://i.ytimg.com/vi/K_PxyMNSgo4/mqdefault.jpg",
       "publishedText": "1 wrz 2026",
@@ -181,7 +181,7 @@
       "move": 0,
       "peak": 5,
       "weeks": 9,
-      "viewsDelta": 19
+      "viewsDelta": 18
     },
     {
       "pos": 8,
@@ -191,7 +191,7 @@
       "artist": "bkluesatan",
       "song": "6paec",
       "title": "bkluesatan - 6paec",
-      "views": 660,
+      "views": 666,
       "url": "https://www.youtube.com/watch?v=eniF9nmftFQ",
       "thumb": "https://i.ytimg.com/vi/eniF9nmftFQ/mqdefault.jpg",
       "publishedText": "8 wrz 2026",
@@ -199,7 +199,7 @@
       "move": 0,
       "peak": 7,
       "weeks": 9,
-      "viewsDelta": 72
+      "viewsDelta": 78
     },
     {
       "pos": 9,
@@ -209,7 +209,7 @@
       "artist": "LuCKy",
       "song": "W moich ramionach",
       "title": "LuCKy - W moich ramionach",
-      "views": 567,
+      "views": 569,
       "url": "https://www.youtube.com/watch?v=wVJGtmgWihY",
       "thumb": "https://i.ytimg.com/vi/wVJGtmgWihY/mqdefault.jpg",
       "publishedText": "30 wrz 2026",
@@ -217,7 +217,7 @@
       "move": 0,
       "peak": 8,
       "weeks": 5,
-      "viewsDelta": 4
+      "viewsDelta": 5
     },
     {
       "pos": 10,
@@ -231,11 +231,11 @@
       "url": "https://www.youtube.com/watch?v=lR_vlC8uh8g",
       "thumb": "https://i.ytimg.com/vi/lR_vlC8uh8g/mqdefault.jpg",
       "publishedText": "8 wrz 2026",
-      "prevPos": null,
-      "move": "new",
+      "prevPos": 10,
+      "move": 0,
       "peak": 8,
       "weeks": 6,
-      "viewsDelta": 6
+      "viewsDelta": 5
     }
   ],
   "allTime": [
@@ -255,7 +255,7 @@
       "move": 0,
       "peak": 1,
       "weeks": 9,
-      "viewsDelta": 20
+      "viewsDelta": 10
     },
     {
       "pos": 2,
@@ -265,7 +265,7 @@
       "artist": "BABY FLAMESTA x WUJA",
       "song": "GANG SHIT NO LAME SHIT",
       "title": "BABY FLAMESTA x WUJA - GANG SHIT NO LAME SHIT (OFFICIAL VIDEO)",
-      "views": 13889,
+      "views": 13891,
       "url": "https://www.youtube.com/watch?v=dXNQgu1agkg",
       "thumb": "https://i.ytimg.com/vi/dXNQgu1agkg/mqdefault.jpg",
       "publishedText": "26 kwi 2024",
@@ -273,7 +273,7 @@
       "move": 0,
       "peak": 2,
       "weeks": 9,
-      "viewsDelta": 30
+      "viewsDelta": 24
     },
     {
       "pos": 3,
@@ -283,7 +283,7 @@
       "artist": "TONY LUGO",
       "song": "BRZYDZI MNIE BRANŻA",
       "title": "TONY LUGO - BRZYDZI MNIE BRANŻA (official video)",
-      "views": 12722,
+      "views": 12724,
       "url": "https://www.youtube.com/watch?v=hI--EHIVO8w",
       "thumb": "https://i.ytimg.com/vi/hI--EHIVO8w/mqdefault.jpg",
       "publishedText": "18 lut 2024",
@@ -291,7 +291,7 @@
       "move": 0,
       "peak": 3,
       "weeks": 9,
-      "viewsDelta": 23
+      "viewsDelta": 22
     },
     {
       "pos": 4,
@@ -309,7 +309,7 @@
       "move": 0,
       "peak": 4,
       "weeks": 9,
-      "viewsDelta": 17
+      "viewsDelta": 15
     },
     {
       "pos": 5,
@@ -327,7 +327,7 @@
       "move": 0,
       "peak": 5,
       "weeks": 9,
-      "viewsDelta": 32
+      "viewsDelta": 25
     },
     {
       "pos": 6,
@@ -337,7 +337,7 @@
       "artist": "G SMOOTH",
       "song": "FADE (Shot by Nighty Visionz)",
       "title": "G SMOOTH - FADE (Shot by Nighty Visionz)",
-      "views": 9673,
+      "views": 9676,
       "url": "https://www.youtube.com/watch?v=x2LVQUvEeW4",
       "thumb": "https://i.ytimg.com/vi/x2LVQUvEeW4/mqdefault.jpg",
       "publishedText": "10 sie 2024",
@@ -345,7 +345,7 @@
       "move": 0,
       "peak": 6,
       "weeks": 9,
-      "viewsDelta": 18
+      "viewsDelta": 20
     },
     {
       "pos": 7,
@@ -355,7 +355,7 @@
       "artist": "BABY FLAMESTA",
       "song": "CRIMINALS & LOCS (FEAT. DG BLUFF) OFFICIAL VIDEO",
       "title": "BABY FLAMESTA - CRIMINALS & LOCS (FEAT. DG BLUFF) OFFICIAL VIDEO",
-      "views": 8560,
+      "views": 8563,
       "url": "https://www.youtube.com/watch?v=A7fYhekJU-I",
       "thumb": "https://i.ytimg.com/vi/A7fYhekJU-I/mqdefault.jpg",
       "publishedText": "23 mar 2024",
@@ -363,7 +363,7 @@
       "move": 0,
       "peak": 7,
       "weeks": 9,
-      "viewsDelta": 25
+      "viewsDelta": 21
     },
     {
       "pos": 8,
@@ -373,7 +373,7 @@
       "artist": "88Dushane",
       "song": "GO GO",
       "title": "88Dushane - GO GO [Oficial Music Video]",
-      "views": 8135,
+      "views": 8136,
       "url": "https://www.youtube.com/watch?v=xRKgD_-BJQs",
       "thumb": "https://i.ytimg.com/vi/xRKgD_-BJQs/mqdefault.jpg",
       "publishedText": "13 paź 2023",
@@ -417,7 +417,7 @@
       "move": 0,
       "peak": 10,
       "weeks": 9,
-      "viewsDelta": 17
+      "viewsDelta": 16
     },
     {
       "pos": 11,
@@ -453,7 +453,7 @@
       "move": 0,
       "peak": 12,
       "weeks": 9,
-      "viewsDelta": 22
+      "viewsDelta": 20
     },
     {
       "pos": 13,
@@ -481,7 +481,7 @@
       "artist": "88Dushane",
       "song": "JAK TRZEBA TO ZGINE ZA SET",
       "title": "88Dushane - JAK TRZEBA TO ZGINE ZA SET",
-      "views": 6387,
+      "views": 6388,
       "url": "https://www.youtube.com/watch?v=gC0bmMqaRp0",
       "thumb": "https://i.ytimg.com/vi/gC0bmMqaRp0/mqdefault.jpg",
       "publishedText": "16 lut 2024",
@@ -489,7 +489,7 @@
       "move": 0,
       "peak": 14,
       "weeks": 9,
-      "viewsDelta": 6
+      "viewsDelta": 7
     },
     {
       "pos": 15,
@@ -525,7 +525,7 @@
       "move": 0,
       "peak": 16,
       "weeks": 9,
-      "viewsDelta": 16
+      "viewsDelta": 12
     },
     {
       "pos": 17,
@@ -535,7 +535,7 @@
       "artist": "WUJA",
       "song": "ALL ALONE",
       "title": "WUJA - ALL ALONE",
-      "views": 4780,
+      "views": 4782,
       "url": "https://www.youtube.com/watch?v=4k7sgidRPDI",
       "thumb": "https://i.ytimg.com/vi/4k7sgidRPDI/mqdefault.jpg",
       "publishedText": "9 cze 2024",
@@ -543,7 +543,7 @@
       "move": 0,
       "peak": 17,
       "weeks": 9,
-      "viewsDelta": 8
+      "viewsDelta": 10
     },
     {
       "pos": 18,
@@ -561,7 +561,7 @@
       "move": 0,
       "peak": 18,
       "weeks": 9,
-      "viewsDelta": 11
+      "viewsDelta": 10
     },
     {
       "pos": 19,
@@ -589,7 +589,7 @@
       "artist": "BABY FLAMESTA",
       "song": "DLA FORMALNOŚCI (TONY LUGO DISS)",
       "title": "BABY FLAMESTA - DLA FORMALNOŚCI (TONY LUGO DISS)",
-      "views": 3999,
+      "views": 4000,
       "url": "https://www.youtube.com/watch?v=5qM3_rAl8-8",
       "thumb": "https://i.ytimg.com/vi/5qM3_rAl8-8/mqdefault.jpg",
       "publishedText": "11 lip 2024",
@@ -597,7 +597,7 @@
       "move": 0,
       "peak": 20,
       "weeks": 9,
-      "viewsDelta": 10
+      "viewsDelta": 11
     },
     {
       "pos": 21,
@@ -615,7 +615,7 @@
       "move": 0,
       "peak": 21,
       "weeks": 9,
-      "viewsDelta": 6
+      "viewsDelta": 4
     },
     {
       "pos": 22,
@@ -643,7 +643,7 @@
       "artist": "TONY LUGO",
       "song": "JUŻ NIE BRZYDZĘ SIĘ TĄ BRANŻĄ",
       "title": "TONY LUGO - JUŻ NIE BRZYDZĘ SIĘ TĄ BRANŻĄ",
-      "views": 3780,
+      "views": 3781,
       "url": "https://www.youtube.com/watch?v=UpFIrX-aWEw",
       "thumb": "https://i.ytimg.com/vi/UpFIrX-aWEw/mqdefault.jpg",
       "publishedText": "4 maj 2024",
@@ -651,7 +651,7 @@
       "move": 0,
       "peak": 23,
       "weeks": 9,
-      "viewsDelta": 5
+      "viewsDelta": 6
     },
     {
       "pos": 24,
@@ -669,7 +669,7 @@
       "move": 0,
       "peak": 24,
       "weeks": 9,
-      "viewsDelta": 6
+      "viewsDelta": 4
     },
     {
       "pos": 25,
@@ -723,7 +723,7 @@
       "move": 0,
       "peak": 27,
       "weeks": 9,
-      "viewsDelta": 12
+      "viewsDelta": 11
     },
     {
       "pos": 28,
@@ -733,7 +733,7 @@
       "artist": "88Dushane",
       "song": "Wow, Wow",
       "title": "88Dushane - Wow, Wow",
-      "views": 2915,
+      "views": 2916,
       "url": "https://www.youtube.com/watch?v=bdrC6hEXTfs",
       "thumb": "https://i.ytimg.com/vi/bdrC6hEXTfs/mqdefault.jpg",
       "publishedText": "18 lis 2023",
@@ -741,7 +741,7 @@
       "move": 0,
       "peak": 27,
       "weeks": 9,
-      "viewsDelta": 6
+      "viewsDelta": 7
     },
     {
       "pos": 29,
@@ -751,7 +751,7 @@
       "artist": "BABY FLAMESTA x DG SULLY",
       "song": "PORN$TAR",
       "title": "BABY FLAMESTA x DG SULLY - PORN$TAR (OFFICIAL VIDEO)",
-      "views": 2792,
+      "views": 2793,
       "url": "https://www.youtube.com/watch?v=bZuoIVpLLDE",
       "thumb": "https://i.ytimg.com/vi/bZuoIVpLLDE/mqdefault.jpg",
       "publishedText": "10 cze 2024",
@@ -805,7 +805,7 @@
       "artist": "BABY FLAMESTA",
       "song": "OneTake Challenge",
       "title": "BABY FLAMESTA - OneTake Challenge",
-      "views": 2548,
+      "views": 2549,
       "url": "https://www.youtube.com/watch?v=FB7JWDz-S30",
       "thumb": "https://i.ytimg.com/vi/FB7JWDz-S30/mqdefault.jpg",
       "publishedText": "24 gru 2025",
@@ -813,7 +813,7 @@
       "move": 0,
       "peak": 32,
       "weeks": 9,
-      "viewsDelta": 14
+      "viewsDelta": 12
     },
     {
       "pos": 33,
@@ -841,7 +841,7 @@
       "artist": "Tiny Shuj",
       "song": "naucz mnie jak kochać",
       "title": "Tiny Shuj - naucz mnie jak kochać",
-      "views": 2485,
+      "views": 2487,
       "url": "https://www.youtube.com/watch?v=ouxZnv13bN8",
       "thumb": "https://i.ytimg.com/vi/ouxZnv13bN8/mqdefault.jpg",
       "publishedText": "12 wrz 2026",
@@ -849,7 +849,7 @@
       "move": 0,
       "peak": 34,
       "weeks": 9,
-      "viewsDelta": 5
+      "viewsDelta": 7
     },
     {
       "pos": 35,
@@ -885,7 +885,7 @@
       "move": 0,
       "peak": 36,
       "weeks": 9,
-      "viewsDelta": 3
+      "viewsDelta": 2
     },
     {
       "pos": 37,
@@ -903,7 +903,7 @@
       "move": 0,
       "peak": 35,
       "weeks": 9,
-      "viewsDelta": 7
+      "viewsDelta": 6
     },
     {
       "pos": 38,
@@ -921,7 +921,7 @@
       "move": 0,
       "peak": 37,
       "weeks": 9,
-      "viewsDelta": 15
+      "viewsDelta": 14
     },
     {
       "pos": 39,
@@ -967,7 +967,7 @@
       "artist": "BIBBY OG",
       "song": "KAPITAN ULICY (Feat - Ana)",
       "title": "BIBBY OG - KAPITAN ULICY (Feat - Ana) (Official Music Video)",
-      "views": 1955,
+      "views": 1956,
       "url": "https://www.youtube.com/watch?v=qAzNpFEe6-k",
       "thumb": "https://i.ytimg.com/vi/qAzNpFEe6-k/mqdefault.jpg",
       "publishedText": "15 sty 2024",
@@ -1039,7 +1039,7 @@
       "artist": "SELENA",
       "song": "MIASTO LOS SANTOS (OSAMU KANEKI Remix)",
       "title": "SELENA - MIASTO LOS SANTOS (OSAMU KANEKI Remix)",
-      "views": 1713,
+      "views": 1717,
       "url": "https://www.youtube.com/watch?v=CWTlZqr-3Is",
       "thumb": "https://i.ytimg.com/vi/CWTlZqr-3Is/mqdefault.jpg",
       "publishedText": "5 lut 2024",
@@ -1047,7 +1047,7 @@
       "move": 0,
       "peak": 45,
       "weeks": 9,
-      "viewsDelta": 0
+      "viewsDelta": 4
     },
     {
       "pos": 46,
@@ -1149,7 +1149,7 @@
       "artist": "bkluesatan",
       "song": "6paec",
       "title": "bkluesatan - 6paec",
-      "views": 660,
+      "views": 666,
       "url": "https://www.youtube.com/watch?v=eniF9nmftFQ",
       "thumb": "https://i.ytimg.com/vi/eniF9nmftFQ/mqdefault.jpg",
       "publishedText": "8 wrz 2026",
@@ -1157,10 +1157,28 @@
       "move": "new",
       "peak": 1,
       "weeks": 2,
-      "viewsDelta": 72
+      "viewsDelta": 78
     },
     {
       "pos": 2,
+      "id": "MQXUotiTsWU",
+      "isLatest": false,
+      "cancelled": false,
+      "artist": "TINY SHUJ SWANFACE",
+      "song": "ciągle nam mało",
+      "title": "TINY SHUJ SWANFACE - ciągle nam mało",
+      "views": 846,
+      "url": "https://www.youtube.com/watch?v=MQXUotiTsWU",
+      "thumb": "https://i.ytimg.com/vi/MQXUotiTsWU/mqdefault.jpg",
+      "publishedText": "23 wrz 2026",
+      "prevPos": 5,
+      "move": 3,
+      "peak": 2,
+      "weeks": 4,
+      "viewsDelta": 28
+    },
+    {
+      "pos": 3,
       "id": "IJXt-qAG-2Q",
       "isLatest": false,
       "cancelled": false,
@@ -1171,75 +1189,39 @@
       "url": "https://www.youtube.com/watch?v=IJXt-qAG-2Q",
       "thumb": "https://i.ytimg.com/vi/IJXt-qAG-2Q/mqdefault.jpg",
       "publishedText": "24 sty 2024",
-      "prevPos": 6,
-      "move": 4,
+      "prevPos": 3,
+      "move": 0,
       "peak": 2,
       "weeks": 6,
-      "viewsDelta": 32
+      "viewsDelta": 25
     },
     {
-      "pos": 3,
+      "pos": 4,
       "id": "dXNQgu1agkg",
       "isLatest": false,
       "cancelled": false,
       "artist": "BABY FLAMESTA x WUJA",
       "song": "GANG SHIT NO LAME SHIT",
       "title": "BABY FLAMESTA x WUJA - GANG SHIT NO LAME SHIT (OFFICIAL VIDEO)",
-      "views": 13889,
+      "views": 13891,
       "url": "https://www.youtube.com/watch?v=dXNQgu1agkg",
       "thumb": "https://i.ytimg.com/vi/dXNQgu1agkg/mqdefault.jpg",
       "publishedText": "26 kwi 2024",
-      "prevPos": 1,
+      "prevPos": 2,
       "move": -2,
       "peak": 1,
       "weeks": 7,
-      "viewsDelta": 30
-    },
-    {
-      "pos": 4,
-      "id": "MQXUotiTsWU",
-      "isLatest": false,
-      "cancelled": false,
-      "artist": "TINY SHUJ SWANFACE",
-      "song": "ciągle nam mało",
-      "title": "TINY SHUJ SWANFACE - ciągle nam mało",
-      "views": 844,
-      "url": "https://www.youtube.com/watch?v=MQXUotiTsWU",
-      "thumb": "https://i.ytimg.com/vi/MQXUotiTsWU/mqdefault.jpg",
-      "publishedText": "23 wrz 2026",
-      "prevPos": 3,
-      "move": -1,
-      "peak": 2,
-      "weeks": 4,
-      "viewsDelta": 26
+      "viewsDelta": 24
     },
     {
       "pos": 5,
-      "id": "A7fYhekJU-I",
-      "isLatest": false,
-      "cancelled": false,
-      "artist": "BABY FLAMESTA",
-      "song": "CRIMINALS & LOCS (FEAT. DG BLUFF) OFFICIAL VIDEO",
-      "title": "BABY FLAMESTA - CRIMINALS & LOCS (FEAT. DG BLUFF) OFFICIAL VIDEO",
-      "views": 8560,
-      "url": "https://www.youtube.com/watch?v=A7fYhekJU-I",
-      "thumb": "https://i.ytimg.com/vi/A7fYhekJU-I/mqdefault.jpg",
-      "publishedText": "23 mar 2024",
-      "prevPos": null,
-      "move": "new",
-      "peak": 4,
-      "weeks": 3,
-      "viewsDelta": 25
-    },
-    {
-      "pos": 6,
       "id": "ZiwMRxTF6vw",
       "isLatest": false,
       "cancelled": false,
       "artist": "Tiny Shuj",
       "song": "TERROR",
       "title": "Tiny Shuj - TERROR",
-      "views": 1076,
+      "views": 1077,
       "url": "https://www.youtube.com/watch?v=ZiwMRxTF6vw",
       "thumb": "https://i.ytimg.com/vi/ZiwMRxTF6vw/mqdefault.jpg",
       "publishedText": "8 wrz 2026",
@@ -1247,25 +1229,43 @@
       "move": "new",
       "peak": 1,
       "weeks": 4,
-      "viewsDelta": 23
+      "viewsDelta": 22
     },
     {
-      "pos": 7,
+      "pos": 6,
       "id": "hI--EHIVO8w",
       "isLatest": false,
       "cancelled": false,
       "artist": "TONY LUGO",
       "song": "BRZYDZI MNIE BRANŻA",
       "title": "TONY LUGO - BRZYDZI MNIE BRANŻA (official video)",
-      "views": 12722,
+      "views": 12724,
       "url": "https://www.youtube.com/watch?v=hI--EHIVO8w",
       "thumb": "https://i.ytimg.com/vi/hI--EHIVO8w/mqdefault.jpg",
       "publishedText": "18 lut 2024",
-      "prevPos": 5,
+      "prevPos": 4,
       "move": -2,
       "peak": 2,
       "weeks": 5,
-      "viewsDelta": 23
+      "viewsDelta": 22
+    },
+    {
+      "pos": 7,
+      "id": "A7fYhekJU-I",
+      "isLatest": false,
+      "cancelled": false,
+      "artist": "BABY FLAMESTA",
+      "song": "CRIMINALS & LOCS (FEAT. DG BLUFF) OFFICIAL VIDEO",
+      "title": "BABY FLAMESTA - CRIMINALS & LOCS (FEAT. DG BLUFF) OFFICIAL VIDEO",
+      "views": 8563,
+      "url": "https://www.youtube.com/watch?v=A7fYhekJU-I",
+      "thumb": "https://i.ytimg.com/vi/A7fYhekJU-I/mqdefault.jpg",
+      "publishedText": "23 mar 2024",
+      "prevPos": null,
+      "move": "new",
+      "peak": 4,
+      "weeks": 3,
+      "viewsDelta": 21
     },
     {
       "pos": 8,
@@ -1283,14 +1283,14 @@
       "move": 0,
       "peak": 6,
       "weeks": 4,
-      "viewsDelta": 22
+      "viewsDelta": 20
     }
   ],
   "artists": [
     {
       "pos": 1,
       "name": "88Dushane",
-      "views": 62483,
+      "views": 62486,
       "songs": 11,
       "bestSong": "Slowly Dying",
       "bestArtist": "88Dushane",
@@ -1300,7 +1300,7 @@
     {
       "pos": 2,
       "name": "TONY LUGO",
-      "views": 54233,
+      "views": 54236,
       "songs": 7,
       "bestSong": "MAINSTREAM (Aysha, Baby Flamesta, BibbyOG DISS)",
       "bestArtist": "TONY LUGO",
@@ -1310,7 +1310,7 @@
     {
       "pos": 3,
       "name": "BABY FLAMESTA",
-      "views": 42461,
+      "views": 42469,
       "songs": 8,
       "bestSong": "GANG SHIT NO LAME SHIT",
       "bestArtist": "BABY FLAMESTA x WUJA",
@@ -1320,7 +1320,7 @@
     {
       "pos": 4,
       "name": "WUJA",
-      "views": 31417,
+      "views": 31422,
       "songs": 7,
       "bestSong": "GANG SHIT NO LAME SHIT",
       "bestArtist": "BABY FLAMESTA x WUJA",
@@ -1330,7 +1330,7 @@
     {
       "pos": 5,
       "name": "G SMOOTH",
-      "views": 16370,
+      "views": 16373,
       "songs": 2,
       "bestSong": "FADE (Shot by Nighty Visionz)",
       "bestArtist": "G SMOOTH",
@@ -1389,7 +1389,7 @@
     }
   ],
   "totals": {
-    "views": 325921,
+    "views": 325966,
     "songs": 191
   },
   "latest": [
@@ -1398,14 +1398,14 @@
       "artist": "TINY SHUJ SWANFACE",
       "song": "GRAMY ZA TRIO",
       "title": "TINY SHUJ SWANFACE - GRAMY ZA TRIO",
-      "views": 321,
+      "views": 323,
       "url": "https://www.youtube.com/watch?v=LJIbzlacU9o",
       "thumb": "https://i.ytimg.com/vi/LJIbzlacU9o/mqdefault.jpg",
       "thumbLarge": "https://i.ytimg.com/vi/LJIbzlacU9o/hqdefault.jpg",
       "publishedAt": "2026-10-03T20:12:48Z",
       "publishedText": "3 paź 2026",
       "isNew": false,
-      "viewsDelta": 8
+      "viewsDelta": 10
     },
     {
       "id": "0klHc62i0sc",
@@ -1419,21 +1419,21 @@
       "publishedAt": "2026-10-01T19:00:09Z",
       "publishedText": "1 paź 2026",
       "isNew": false,
-      "viewsDelta": 10
+      "viewsDelta": 9
     },
     {
       "id": "wVJGtmgWihY",
       "artist": "LuCKy",
       "song": "W moich ramionach",
       "title": "LuCKy - W moich ramionach",
-      "views": 567,
+      "views": 569,
       "url": "https://www.youtube.com/watch?v=wVJGtmgWihY",
       "thumb": "https://i.ytimg.com/vi/wVJGtmgWihY/mqdefault.jpg",
       "thumbLarge": "https://i.ytimg.com/vi/wVJGtmgWihY/hqdefault.jpg",
       "publishedAt": "2026-09-30T16:30:10Z",
       "publishedText": "30 wrz 2026",
       "isNew": false,
-      "viewsDelta": 4
+      "viewsDelta": 5
     }
   ]
 }
