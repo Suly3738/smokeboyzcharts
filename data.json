@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T21:39:11.818Z",
-  "chartDate": "2026-12-16",
-  "prevDate": "2026-12-09",
+  "generatedAt": "2026-12-17T02:14:56.235Z",
+  "chartDate": "2026-12-17",
+  "prevDate": "2026-12-10",
   "channel": {
     "title": "Pixa Roleplay",
     "url": "https://www.youtube.com/@PixaRoleplay"
@@ -65,7 +65,7 @@
       "artist": "Tiny Shuj",
       "song": "naucz mnie jak kochać",
       "title": "Tiny Shuj - naucz mnie jak kochać",
-      "views": 2503,
+      "views": 2504,
       "url": "https://www.youtube.com/watch?v=ouxZnv13bN8",
       "thumb": "https://i.ytimg.com/vi/ouxZnv13bN8/mqdefault.jpg",
       "publishedText": "12 wrz 2026",
@@ -73,7 +73,7 @@
       "move": 0,
       "peak": 1,
       "weeks": 11,
-      "viewsDelta": 16
+      "viewsDelta": 17
     },
     {
       "pos": 2,
@@ -91,43 +91,43 @@
       "move": 0,
       "peak": 2,
       "weeks": 11,
-      "viewsDelta": 5
+      "viewsDelta": 4
     },
     {
       "pos": 3,
-      "id": "MyIL46VKAyM",
-      "isLatest": false,
-      "cancelled": false,
-      "artist": "ISY",
-      "song": "ZAZA",
-      "title": "ISY - ZAZA",
-      "views": 1209,
-      "url": "https://www.youtube.com/watch?v=MyIL46VKAyM",
-      "thumb": "https://i.ytimg.com/vi/MyIL46VKAyM/mqdefault.jpg",
-      "publishedText": "19 wrz 2026",
-      "prevPos": 3,
-      "move": 0,
-      "peak": 3,
-      "weeks": 9,
-      "viewsDelta": 6
-    },
-    {
-      "pos": 4,
       "id": "_yAfcKGcz7Y",
       "isLatest": false,
       "cancelled": false,
       "artist": "Tiny Shuj",
       "song": "Nowy cali G",
       "title": "Tiny Shuj - Nowy cali G",
-      "views": 1209,
+      "views": 1211,
       "url": "https://www.youtube.com/watch?v=_yAfcKGcz7Y",
       "thumb": "https://i.ytimg.com/vi/_yAfcKGcz7Y/mqdefault.jpg",
       "publishedText": "17 sie 2026",
       "prevPos": 4,
-      "move": 0,
+      "move": 1,
       "peak": 3,
       "weeks": 11,
-      "viewsDelta": 17
+      "viewsDelta": 18
+    },
+    {
+      "pos": 4,
+      "id": "MyIL46VKAyM",
+      "isLatest": false,
+      "cancelled": false,
+      "artist": "ISY",
+      "song": "ZAZA",
+      "title": "ISY - ZAZA",
+      "views": 1210,
+      "url": "https://www.youtube.com/watch?v=MyIL46VKAyM",
+      "thumb": "https://i.ytimg.com/vi/MyIL46VKAyM/mqdefault.jpg",
+      "publishedText": "19 wrz 2026",
+      "prevPos": 3,
+      "move": -1,
+      "peak": 3,
+      "weeks": 9,
+      "viewsDelta": 6
     },
     {
       "pos": 5,
@@ -137,7 +137,7 @@
       "artist": "Tiny Shuj",
       "song": "TERROR",
       "title": "Tiny Shuj - TERROR",
-      "views": 1105,
+      "views": 1106,
       "url": "https://www.youtube.com/watch?v=ZiwMRxTF6vw",
       "thumb": "https://i.ytimg.com/vi/ZiwMRxTF6vw/mqdefault.jpg",
       "publishedText": "8 wrz 2026",
@@ -145,7 +145,7 @@
       "move": 0,
       "peak": 4,
       "weeks": 11,
-      "viewsDelta": 21
+      "viewsDelta": 20
     },
     {
       "pos": 6,
@@ -155,7 +155,7 @@
       "artist": "TINY SHUJ SWANFACE",
       "song": "ciągle nam mało",
       "title": "TINY SHUJ SWANFACE - ciągle nam mało",
-      "views": 898,
+      "views": 899,
       "url": "https://www.youtube.com/watch?v=MQXUotiTsWU",
       "thumb": "https://i.ytimg.com/vi/MQXUotiTsWU/mqdefault.jpg",
       "publishedText": "23 wrz 2026",
@@ -163,7 +163,7 @@
       "move": 0,
       "peak": 6,
       "weeks": 9,
-      "viewsDelta": 38
+      "viewsDelta": 35
     },
     {
       "pos": 7,
@@ -173,7 +173,7 @@
       "artist": "txnyuchkiechkaser",
       "song": "KMS",
       "title": "txnyuchkiechkaser - KMS",
-      "views": 798,
+      "views": 799,
       "url": "https://www.youtube.com/watch?v=K_PxyMNSgo4",
       "thumb": "https://i.ytimg.com/vi/K_PxyMNSgo4/mqdefault.jpg",
       "publishedText": "1 wrz 2026",
@@ -181,7 +181,7 @@
       "move": 0,
       "peak": 5,
       "weeks": 11,
-      "viewsDelta": 13
+      "viewsDelta": 14
     },
     {
       "pos": 8,
@@ -199,7 +199,7 @@
       "move": 0,
       "peak": 7,
       "weeks": 11,
-      "viewsDelta": 23
+      "viewsDelta": 16
     },
     {
       "pos": 9,
@@ -217,7 +217,7 @@
       "move": 0,
       "peak": 8,
       "weeks": 7,
-      "viewsDelta": 8
+      "viewsDelta": 6
     },
     {
       "pos": 10,
@@ -247,7 +247,7 @@
       "artist": "TONY LUGO",
       "song": "MAINSTREAM (Aysha, Baby Flamesta, BibbyOG DISS)",
       "title": "TONY LUGO - MAINSTREAM (Aysha, Baby Flamesta, BibbyOG DISS)",
-      "views": 14738,
+      "views": 14739,
       "url": "https://www.youtube.com/watch?v=N6ZIMdfZZmI",
       "thumb": "https://i.ytimg.com/vi/N6ZIMdfZZmI/mqdefault.jpg",
       "publishedText": "8 sie 2024",
@@ -255,7 +255,7 @@
       "move": 0,
       "peak": 1,
       "weeks": 11,
-      "viewsDelta": 25
+      "viewsDelta": 23
     },
     {
       "pos": 2,
@@ -265,7 +265,7 @@
       "artist": "BABY FLAMESTA x WUJA",
       "song": "GANG SHIT NO LAME SHIT",
       "title": "BABY FLAMESTA x WUJA - GANG SHIT NO LAME SHIT (OFFICIAL VIDEO)",
-      "views": 13937,
+      "views": 13940,
       "url": "https://www.youtube.com/watch?v=dXNQgu1agkg",
       "thumb": "https://i.ytimg.com/vi/dXNQgu1agkg/mqdefault.jpg",
       "publishedText": "26 kwi 2024",
@@ -283,7 +283,7 @@
       "artist": "TONY LUGO",
       "song": "BRZYDZI MNIE BRANŻA",
       "title": "TONY LUGO - BRZYDZI MNIE BRANŻA (official video)",
-      "views": 12768,
+      "views": 12769,
       "url": "https://www.youtube.com/watch?v=hI--EHIVO8w",
       "thumb": "https://i.ytimg.com/vi/hI--EHIVO8w/mqdefault.jpg",
       "publishedText": "18 lut 2024",
@@ -291,7 +291,7 @@
       "move": 0,
       "peak": 3,
       "weeks": 11,
-      "viewsDelta": 25
+      "viewsDelta": 23
     },
     {
       "pos": 4,
@@ -301,7 +301,7 @@
       "artist": "TONY LUGO",
       "song": "ONE SHOT ONE KILL (WUJA DISS)",
       "title": "TONY LUGO - ONE SHOT ONE KILL (WUJA DISS)",
-      "views": 11325,
+      "views": 11327,
       "url": "https://www.youtube.com/watch?v=GcFByoqlJgY",
       "thumb": "https://i.ytimg.com/vi/GcFByoqlJgY/mqdefault.jpg",
       "publishedText": "29 sty 2024",
@@ -309,7 +309,7 @@
       "move": 0,
       "peak": 4,
       "weeks": 11,
-      "viewsDelta": 24
+      "viewsDelta": 26
     },
     {
       "pos": 5,
@@ -319,7 +319,7 @@
       "artist": "88Dushane",
       "song": "Slowly Dying",
       "title": "88Dushane - Slowly Dying (Official Cinematic Video)",
-      "views": 10366,
+      "views": 10368,
       "url": "https://www.youtube.com/watch?v=IJXt-qAG-2Q",
       "thumb": "https://i.ytimg.com/vi/IJXt-qAG-2Q/mqdefault.jpg",
       "publishedText": "24 sty 2024",
@@ -327,7 +327,7 @@
       "move": 0,
       "peak": 5,
       "weeks": 11,
-      "viewsDelta": 13
+      "viewsDelta": 14
     },
     {
       "pos": 6,
@@ -337,7 +337,7 @@
       "artist": "G SMOOTH",
       "song": "FADE (Shot by Nighty Visionz)",
       "title": "G SMOOTH - FADE (Shot by Nighty Visionz)",
-      "views": 9745,
+      "views": 9747,
       "url": "https://www.youtube.com/watch?v=x2LVQUvEeW4",
       "thumb": "https://i.ytimg.com/vi/x2LVQUvEeW4/mqdefault.jpg",
       "publishedText": "10 sie 2024",
@@ -345,7 +345,7 @@
       "move": 0,
       "peak": 6,
       "weeks": 11,
-      "viewsDelta": 30
+      "viewsDelta": 27
     },
     {
       "pos": 7,
@@ -363,7 +363,7 @@
       "move": 0,
       "peak": 7,
       "weeks": 11,
-      "viewsDelta": 18
+      "viewsDelta": 14
     },
     {
       "pos": 8,
@@ -381,7 +381,7 @@
       "move": 0,
       "peak": 8,
       "weeks": 11,
-      "viewsDelta": 16
+      "viewsDelta": 13
     },
     {
       "pos": 9,
@@ -399,7 +399,7 @@
       "move": 0,
       "peak": 9,
       "weeks": 11,
-      "viewsDelta": 26
+      "viewsDelta": 21
     },
     {
       "pos": 10,
@@ -409,7 +409,7 @@
       "artist": "TONY LUGO",
       "song": "88 (Snapmatic Video)",
       "title": "TONY LUGO - 88 (Snapmatic Video)",
-      "views": 7053,
+      "views": 7054,
       "url": "https://www.youtube.com/watch?v=Pun1oxeNjE8",
       "thumb": "https://i.ytimg.com/vi/Pun1oxeNjE8/mqdefault.jpg",
       "publishedText": "7 lut 2024",
@@ -417,7 +417,7 @@
       "move": 0,
       "peak": 10,
       "weeks": 11,
-      "viewsDelta": 19
+      "viewsDelta": 14
     },
     {
       "pos": 11,
@@ -435,7 +435,7 @@
       "move": 0,
       "peak": 10,
       "weeks": 11,
-      "viewsDelta": 4
+      "viewsDelta": 2
     },
     {
       "pos": 12,
@@ -453,7 +453,7 @@
       "move": 0,
       "peak": 12,
       "weeks": 11,
-      "viewsDelta": 16
+      "viewsDelta": 14
     },
     {
       "pos": 13,
@@ -463,7 +463,7 @@
       "artist": "G SMOOTH",
       "song": "TROUBLE",
       "title": "G SMOOTH - TROUBLE",
-      "views": 6710,
+      "views": 6711,
       "url": "https://www.youtube.com/watch?v=dcbSyridlM8",
       "thumb": "https://i.ytimg.com/vi/dcbSyridlM8/mqdefault.jpg",
       "publishedText": "27 lip 2024",
@@ -471,7 +471,7 @@
       "move": 0,
       "peak": 13,
       "weeks": 11,
-      "viewsDelta": 11
+      "viewsDelta": 12
     },
     {
       "pos": 14,
@@ -489,7 +489,7 @@
       "move": 0,
       "peak": 14,
       "weeks": 11,
-      "viewsDelta": 13
+      "viewsDelta": 12
     },
     {
       "pos": 15,
@@ -507,7 +507,7 @@
       "move": 0,
       "peak": 15,
       "weeks": 11,
-      "viewsDelta": 6
+      "viewsDelta": 4
     },
     {
       "pos": 16,
@@ -525,7 +525,7 @@
       "move": 0,
       "peak": 16,
       "weeks": 11,
-      "viewsDelta": 11
+      "viewsDelta": 7
     },
     {
       "pos": 17,
@@ -535,7 +535,7 @@
       "artist": "WUJA",
       "song": "ALL ALONE",
       "title": "WUJA - ALL ALONE",
-      "views": 4788,
+      "views": 4789,
       "url": "https://www.youtube.com/watch?v=4k7sgidRPDI",
       "thumb": "https://i.ytimg.com/vi/4k7sgidRPDI/mqdefault.jpg",
       "publishedText": "9 cze 2024",
@@ -543,7 +543,7 @@
       "move": 0,
       "peak": 17,
       "weeks": 11,
-      "viewsDelta": 5
+      "viewsDelta": 4
     },
     {
       "pos": 18,
@@ -579,7 +579,7 @@
       "move": 0,
       "peak": 19,
       "weeks": 11,
-      "viewsDelta": 10
+      "viewsDelta": 8
     },
     {
       "pos": 20,
@@ -597,7 +597,7 @@
       "move": 0,
       "peak": 20,
       "weeks": 11,
-      "viewsDelta": 9
+      "viewsDelta": 6
     },
     {
       "pos": 21,
@@ -615,7 +615,7 @@
       "move": 0,
       "peak": 21,
       "weeks": 11,
-      "viewsDelta": 6
+      "viewsDelta": 5
     },
     {
       "pos": 22,
@@ -643,7 +643,7 @@
       "artist": "TONY LUGO",
       "song": "JUŻ NIE BRZYDZĘ SIĘ TĄ BRANŻĄ",
       "title": "TONY LUGO - JUŻ NIE BRZYDZĘ SIĘ TĄ BRANŻĄ",
-      "views": 3792,
+      "views": 3793,
       "url": "https://www.youtube.com/watch?v=UpFIrX-aWEw",
       "thumb": "https://i.ytimg.com/vi/UpFIrX-aWEw/mqdefault.jpg",
       "publishedText": "4 maj 2024",
@@ -651,7 +651,7 @@
       "move": 0,
       "peak": 23,
       "weeks": 11,
-      "viewsDelta": 4
+      "viewsDelta": 5
     },
     {
       "pos": 24,
@@ -687,7 +687,7 @@
       "move": 0,
       "peak": 25,
       "weeks": 11,
-      "viewsDelta": 9
+      "viewsDelta": 7
     },
     {
       "pos": 26,
@@ -705,7 +705,7 @@
       "move": 0,
       "peak": 26,
       "weeks": 11,
-      "viewsDelta": 4
+      "viewsDelta": 3
     },
     {
       "pos": 27,
@@ -723,7 +723,7 @@
       "move": 0,
       "peak": 27,
       "weeks": 11,
-      "viewsDelta": 15
+      "viewsDelta": 13
     },
     {
       "pos": 28,
@@ -741,7 +741,7 @@
       "move": 0,
       "peak": 27,
       "weeks": 11,
-      "viewsDelta": 11
+      "viewsDelta": 10
     },
     {
       "pos": 29,
@@ -759,7 +759,7 @@
       "move": 0,
       "peak": 29,
       "weeks": 11,
-      "viewsDelta": 6
+      "viewsDelta": 4
     },
     {
       "pos": 30,
@@ -787,7 +787,7 @@
       "artist": "88Dushane x msloo",
       "song": "$tars Avenue",
       "title": "88Dushane x msloo - $tars Avenue",
-      "views": 2679,
+      "views": 2680,
       "url": "https://www.youtube.com/watch?v=RoimmOxAv2s",
       "thumb": "https://i.ytimg.com/vi/RoimmOxAv2s/mqdefault.jpg",
       "publishedText": "8 gru 2023",
@@ -795,7 +795,7 @@
       "move": 0,
       "peak": 31,
       "weeks": 11,
-      "viewsDelta": 0
+      "viewsDelta": 1
     },
     {
       "pos": 32,
@@ -805,7 +805,7 @@
       "artist": "BABY FLAMESTA",
       "song": "OneTake Challenge",
       "title": "BABY FLAMESTA - OneTake Challenge",
-      "views": 2574,
+      "views": 2575,
       "url": "https://www.youtube.com/watch?v=FB7JWDz-S30",
       "thumb": "https://i.ytimg.com/vi/FB7JWDz-S30/mqdefault.jpg",
       "publishedText": "24 gru 2025",
@@ -813,7 +813,7 @@
       "move": 0,
       "peak": 32,
       "weeks": 11,
-      "viewsDelta": 16
+      "viewsDelta": 12
     },
     {
       "pos": 33,
@@ -831,7 +831,7 @@
       "move": 0,
       "peak": 32,
       "weeks": 11,
-      "viewsDelta": 2
+      "viewsDelta": 1
     },
     {
       "pos": 34,
@@ -841,7 +841,7 @@
       "artist": "Tiny Shuj",
       "song": "naucz mnie jak kochać",
       "title": "Tiny Shuj - naucz mnie jak kochać",
-      "views": 2503,
+      "views": 2504,
       "url": "https://www.youtube.com/watch?v=ouxZnv13bN8",
       "thumb": "https://i.ytimg.com/vi/ouxZnv13bN8/mqdefault.jpg",
       "publishedText": "12 wrz 2026",
@@ -849,7 +849,7 @@
       "move": 0,
       "peak": 34,
       "weeks": 11,
-      "viewsDelta": 16
+      "viewsDelta": 17
     },
     {
       "pos": 35,
@@ -867,7 +867,7 @@
       "move": 0,
       "peak": 34,
       "weeks": 11,
-      "viewsDelta": 8
+      "viewsDelta": 6
     },
     {
       "pos": 36,
@@ -903,7 +903,7 @@
       "move": 0,
       "peak": 35,
       "weeks": 11,
-      "viewsDelta": 5
+      "viewsDelta": 4
     },
     {
       "pos": 38,
@@ -957,7 +957,7 @@
       "move": 0,
       "peak": 39,
       "weeks": 11,
-      "viewsDelta": 1
+      "viewsDelta": 0
     },
     {
       "pos": 41,
@@ -1039,7 +1039,7 @@
       "artist": "SELENA",
       "song": "MIASTO LOS SANTOS (OSAMU KANEKI Remix)",
       "title": "SELENA - MIASTO LOS SANTOS (OSAMU KANEKI Remix)",
-      "views": 1740,
+      "views": 1742,
       "url": "https://www.youtube.com/watch?v=CWTlZqr-3Is",
       "thumb": "https://i.ytimg.com/vi/CWTlZqr-3Is/mqdefault.jpg",
       "publishedText": "5 lut 2024",
@@ -1047,7 +1047,7 @@
       "move": 0,
       "peak": 45,
       "weeks": 11,
-      "viewsDelta": 4
+      "viewsDelta": 6
     },
     {
       "pos": 46,
@@ -1119,7 +1119,7 @@
       "move": 0,
       "peak": 49,
       "weeks": 11,
-      "viewsDelta": 5
+      "viewsDelta": 3
     },
     {
       "pos": 50,
@@ -1143,39 +1143,39 @@
   "rising": [
     {
       "pos": 1,
-      "id": "MQXUotiTsWU",
-      "isLatest": false,
-      "cancelled": false,
-      "artist": "TINY SHUJ SWANFACE",
-      "song": "ciągle nam mało",
-      "title": "TINY SHUJ SWANFACE - ciągle nam mało",
-      "views": 898,
-      "url": "https://www.youtube.com/watch?v=MQXUotiTsWU",
-      "thumb": "https://i.ytimg.com/vi/MQXUotiTsWU/mqdefault.jpg",
-      "publishedText": "23 wrz 2026",
-      "prevPos": 6,
-      "move": 5,
-      "peak": 1,
-      "weeks": 6,
-      "viewsDelta": 38
-    },
-    {
-      "pos": 2,
       "id": "Ugb1857cO_w",
       "isLatest": false,
       "cancelled": false,
       "artist": "ZIZI",
       "song": "PLAYA TALK (92/BABYDASH DISS)",
       "title": "ZIZI - PLAYA TALK (92/BABYDASH DISS)",
-      "views": 1062,
+      "views": 1064,
       "url": "https://www.youtube.com/watch?v=Ugb1857cO_w",
       "thumb": "https://i.ytimg.com/vi/Ugb1857cO_w/mqdefault.jpg",
       "publishedText": "10 gru 2025",
       "prevPos": null,
       "move": "new",
-      "peak": 2,
+      "peak": 1,
       "weeks": 1,
-      "viewsDelta": 36
+      "viewsDelta": 38
+    },
+    {
+      "pos": 2,
+      "id": "MQXUotiTsWU",
+      "isLatest": false,
+      "cancelled": false,
+      "artist": "TINY SHUJ SWANFACE",
+      "song": "ciągle nam mało",
+      "title": "TINY SHUJ SWANFACE - ciągle nam mało",
+      "views": 899,
+      "url": "https://www.youtube.com/watch?v=MQXUotiTsWU",
+      "thumb": "https://i.ytimg.com/vi/MQXUotiTsWU/mqdefault.jpg",
+      "publishedText": "23 wrz 2026",
+      "prevPos": 6,
+      "move": 4,
+      "peak": 1,
+      "weeks": 6,
+      "viewsDelta": 35
     },
     {
       "pos": 3,
@@ -1185,7 +1185,7 @@
       "artist": "bandodapluuh",
       "song": "freestyle#1",
       "title": "bandodapluuh - freestyle#1",
-      "views": 507,
+      "views": 511,
       "url": "https://www.youtube.com/watch?v=c8xBlAdCe54",
       "thumb": "https://i.ytimg.com/vi/c8xBlAdCe54/mqdefault.jpg",
       "publishedText": "20 gru 2025",
@@ -1193,46 +1193,64 @@
       "move": "new",
       "peak": 3,
       "weeks": 1,
-      "viewsDelta": 30
+      "viewsDelta": 34
     },
     {
       "pos": 4,
-      "id": "x2LVQUvEeW4",
-      "isLatest": false,
-      "cancelled": true,
-      "artist": "G SMOOTH",
-      "song": "FADE (Shot by Nighty Visionz)",
-      "title": "G SMOOTH - FADE (Shot by Nighty Visionz)",
-      "views": 9745,
-      "url": "https://www.youtube.com/watch?v=x2LVQUvEeW4",
-      "thumb": "https://i.ytimg.com/vi/x2LVQUvEeW4/mqdefault.jpg",
-      "publishedText": "10 sie 2024",
-      "prevPos": 2,
-      "move": -2,
-      "peak": 1,
-      "weeks": 7,
-      "viewsDelta": 30
-    },
-    {
-      "pos": 5,
       "id": "dXNQgu1agkg",
       "isLatest": false,
       "cancelled": false,
       "artist": "BABY FLAMESTA x WUJA",
       "song": "GANG SHIT NO LAME SHIT",
       "title": "BABY FLAMESTA x WUJA - GANG SHIT NO LAME SHIT (OFFICIAL VIDEO)",
-      "views": 13937,
+      "views": 13940,
       "url": "https://www.youtube.com/watch?v=dXNQgu1agkg",
       "thumb": "https://i.ytimg.com/vi/dXNQgu1agkg/mqdefault.jpg",
       "publishedText": "26 kwi 2024",
-      "prevPos": 8,
+      "prevPos": 7,
       "move": 3,
       "peak": 1,
       "weeks": 9,
       "viewsDelta": 29
     },
     {
+      "pos": 5,
+      "id": "x2LVQUvEeW4",
+      "isLatest": false,
+      "cancelled": true,
+      "artist": "G SMOOTH",
+      "song": "FADE (Shot by Nighty Visionz)",
+      "title": "G SMOOTH - FADE (Shot by Nighty Visionz)",
+      "views": 9747,
+      "url": "https://www.youtube.com/watch?v=x2LVQUvEeW4",
+      "thumb": "https://i.ytimg.com/vi/x2LVQUvEeW4/mqdefault.jpg",
+      "publishedText": "10 sie 2024",
+      "prevPos": 2,
+      "move": -3,
+      "peak": 1,
+      "weeks": 7,
+      "viewsDelta": 27
+    },
+    {
       "pos": 6,
+      "id": "GcFByoqlJgY",
+      "isLatest": false,
+      "cancelled": false,
+      "artist": "TONY LUGO",
+      "song": "ONE SHOT ONE KILL (WUJA DISS)",
+      "title": "TONY LUGO - ONE SHOT ONE KILL (WUJA DISS)",
+      "views": 11327,
+      "url": "https://www.youtube.com/watch?v=GcFByoqlJgY",
+      "thumb": "https://i.ytimg.com/vi/GcFByoqlJgY/mqdefault.jpg",
+      "publishedText": "29 sty 2024",
+      "prevPos": null,
+      "move": "new",
+      "peak": 2,
+      "weeks": 8,
+      "viewsDelta": 26
+    },
+    {
+      "pos": 7,
       "id": "LJIbzlacU9o",
       "isLatest": true,
       "cancelled": false,
@@ -1243,29 +1261,11 @@
       "url": "https://www.youtube.com/watch?v=LJIbzlacU9o",
       "thumb": "https://i.ytimg.com/vi/LJIbzlacU9o/mqdefault.jpg",
       "publishedText": "3 paź 2026",
-      "prevPos": 5,
-      "move": -1,
+      "prevPos": 3,
+      "move": -4,
       "peak": 3,
       "weeks": 2,
-      "viewsDelta": 26
-    },
-    {
-      "pos": 7,
-      "id": "MBXLnCzPBX0",
-      "isLatest": false,
-      "cancelled": false,
-      "artist": "88Dushane",
-      "song": "BIG MONEY MOVES",
-      "title": "88Dushane - BIG MONEY MOVES [Official Music Video]",
-      "views": 7720,
-      "url": "https://www.youtube.com/watch?v=MBXLnCzPBX0",
-      "thumb": "https://i.ytimg.com/vi/MBXLnCzPBX0/mqdefault.jpg",
-      "publishedText": "4 lis 2023",
-      "prevPos": null,
-      "move": "new",
-      "peak": 7,
-      "weeks": 2,
-      "viewsDelta": 26
+      "viewsDelta": 24
     },
     {
       "pos": 8,
@@ -1275,7 +1275,7 @@
       "artist": "TONY LUGO",
       "song": "MAINSTREAM (Aysha, Baby Flamesta, BibbyOG DISS)",
       "title": "TONY LUGO - MAINSTREAM (Aysha, Baby Flamesta, BibbyOG DISS)",
-      "views": 14738,
+      "views": 14739,
       "url": "https://www.youtube.com/watch?v=N6ZIMdfZZmI",
       "thumb": "https://i.ytimg.com/vi/N6ZIMdfZZmI/mqdefault.jpg",
       "publishedText": "8 sie 2024",
@@ -1283,14 +1283,14 @@
       "move": "new",
       "peak": 1,
       "weeks": 8,
-      "viewsDelta": 25
+      "viewsDelta": 23
     }
   ],
   "artists": [
     {
       "pos": 1,
       "name": "88Dushane",
-      "views": 62662,
+      "views": 62665,
       "songs": 11,
       "bestSong": "Slowly Dying",
       "bestArtist": "88Dushane",
@@ -1300,7 +1300,7 @@
     {
       "pos": 2,
       "name": "TONY LUGO",
-      "views": 54412,
+      "views": 54418,
       "songs": 7,
       "bestSong": "MAINSTREAM (Aysha, Baby Flamesta, BibbyOG DISS)",
       "bestArtist": "TONY LUGO",
@@ -1310,7 +1310,7 @@
     {
       "pos": 3,
       "name": "BABY FLAMESTA",
-      "views": 42670,
+      "views": 42674,
       "songs": 8,
       "bestSong": "GANG SHIT NO LAME SHIT",
       "bestArtist": "BABY FLAMESTA x WUJA",
@@ -1320,7 +1320,7 @@
     {
       "pos": 4,
       "name": "WUJA",
-      "views": 31508,
+      "views": 31512,
       "songs": 7,
       "bestSong": "GANG SHIT NO LAME SHIT",
       "bestArtist": "BABY FLAMESTA x WUJA",
@@ -1330,7 +1330,7 @@
     {
       "pos": 5,
       "name": "G SMOOTH",
-      "views": 16455,
+      "views": 16458,
       "songs": 2,
       "bestSong": "FADE (Shot by Nighty Visionz)",
       "bestArtist": "G SMOOTH",
@@ -1389,7 +1389,7 @@
     }
   ],
   "totals": {
-    "views": 327318,
+    "views": 327351,
     "songs": 191
   },
   "latest": [
@@ -1405,7 +1405,7 @@
       "publishedAt": "2026-10-03T20:12:48Z",
       "publishedText": "3 paź 2026",
       "isNew": false,
-      "viewsDelta": 26
+      "viewsDelta": 24
     },
     {
       "id": "0klHc62i0sc",
@@ -1433,7 +1433,7 @@
       "publishedAt": "2026-09-30T16:30:10Z",
       "publishedText": "30 wrz 2026",
       "isNew": false,
-      "viewsDelta": 8
+      "viewsDelta": 6
     }
   ]
 }
