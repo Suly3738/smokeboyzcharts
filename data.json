@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T04:56:18.851Z",
+  "generatedAt": "2026-12-19T10:38:43.860Z",
   "chartDate": "2026-12-19",
   "prevDate": "2026-12-12",
   "channel": {
@@ -355,7 +355,7 @@
       "artist": "BABY FLAMESTA",
       "song": "CRIMINALS & LOCS (FEAT. DG BLUFF) OFFICIAL VIDEO",
       "title": "BABY FLAMESTA - CRIMINALS & LOCS (FEAT. DG BLUFF) OFFICIAL VIDEO",
-      "views": 8607,
+      "views": 8608,
       "url": "https://www.youtube.com/watch?v=A7fYhekJU-I",
       "thumb": "https://i.ytimg.com/vi/A7fYhekJU-I/mqdefault.jpg",
       "publishedText": "23 mar 2024",
@@ -363,7 +363,7 @@
       "move": 0,
       "peak": 7,
       "weeks": 11,
-      "viewsDelta": 14
+      "viewsDelta": 15
     },
     {
       "pos": 8,
@@ -517,7 +517,7 @@
       "artist": "88Dushane",
       "song": "Hanging With Wolves DURK REMIX",
       "title": "88Dushane - Hanging With Wolves DURK REMIX (Official Music Video)",
-      "views": 5152,
+      "views": 5153,
       "url": "https://www.youtube.com/watch?v=w20yZzvA87s",
       "thumb": "https://i.ytimg.com/vi/w20yZzvA87s/mqdefault.jpg",
       "publishedText": "17 sty 2024",
@@ -525,7 +525,7 @@
       "move": 0,
       "peak": 16,
       "weeks": 11,
-      "viewsDelta": 3
+      "viewsDelta": 4
     },
     {
       "pos": 17,
@@ -733,7 +733,7 @@
       "artist": "88Dushane",
       "song": "Wow, Wow",
       "title": "88Dushane - Wow, Wow",
-      "views": 2933,
+      "views": 2934,
       "url": "https://www.youtube.com/watch?v=bdrC6hEXTfs",
       "thumb": "https://i.ytimg.com/vi/bdrC6hEXTfs/mqdefault.jpg",
       "publishedText": "18 lis 2023",
@@ -741,7 +741,7 @@
       "move": 0,
       "peak": 27,
       "weeks": 11,
-      "viewsDelta": 6
+      "viewsDelta": 7
     },
     {
       "pos": 29,
@@ -967,7 +967,7 @@
       "artist": "BIBBY OG",
       "song": "KAPITAN ULICY (Feat - Ana)",
       "title": "BIBBY OG - KAPITAN ULICY (Feat - Ana) (Official Music Video)",
-      "views": 1961,
+      "views": 1962,
       "url": "https://www.youtube.com/watch?v=qAzNpFEe6-k",
       "thumb": "https://i.ytimg.com/vi/qAzNpFEe6-k/mqdefault.jpg",
       "publishedText": "15 sty 2024",
@@ -975,7 +975,7 @@
       "move": 0,
       "peak": 41,
       "weeks": 11,
-      "viewsDelta": 2
+      "viewsDelta": 3
     },
     {
       "pos": 42,
@@ -1290,7 +1290,7 @@
     {
       "pos": 1,
       "name": "88Dushane",
-      "views": 62693,
+      "views": 62695,
       "songs": 11,
       "bestSong": "Slowly Dying",
       "bestArtist": "88Dushane",
@@ -1310,7 +1310,7 @@
     {
       "pos": 3,
       "name": "BABY FLAMESTA",
-      "views": 42728,
+      "views": 42729,
       "songs": 8,
       "bestSong": "GANG SHIT NO LAME SHIT",
       "bestArtist": "BABY FLAMESTA x WUJA",
@@ -1350,7 +1350,7 @@
     {
       "pos": 7,
       "name": "ST",
-      "views": 8525,
+      "views": 8526,
       "songs": 15,
       "bestSong": "Actin Crazy",
       "bestArtist": "ST",
@@ -1389,7 +1389,7 @@
     }
   ],
   "totals": {
-    "views": 327620,
+    "views": 327629,
     "songs": 191
   },
   "latest": [
