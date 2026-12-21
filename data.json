@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:19:24.427Z",
+  "generatedAt": "2026-12-21T14:55:42.638Z",
   "chartDate": "2026-12-21",
   "prevDate": "2026-12-14",
   "channel": {
@@ -191,7 +191,7 @@
       "artist": "bkluesatan",
       "song": "6paec",
       "title": "bkluesatan - 6paec",
-      "views": 742,
+      "views": 743,
       "url": "https://www.youtube.com/watch?v=eniF9nmftFQ",
       "thumb": "https://i.ytimg.com/vi/eniF9nmftFQ/mqdefault.jpg",
       "publishedText": "8 wrz 2026",
@@ -199,7 +199,7 @@
       "move": 0,
       "peak": 7,
       "weeks": 12,
-      "viewsDelta": 22
+      "viewsDelta": 23
     },
     {
       "pos": 9,
@@ -283,7 +283,7 @@
       "artist": "TONY LUGO",
       "song": "BRZYDZI MNIE BRANŻA",
       "title": "TONY LUGO - BRZYDZI MNIE BRANŻA (official video)",
-      "views": 12781,
+      "views": 12786,
       "url": "https://www.youtube.com/watch?v=hI--EHIVO8w",
       "thumb": "https://i.ytimg.com/vi/hI--EHIVO8w/mqdefault.jpg",
       "publishedText": "18 lut 2024",
@@ -291,7 +291,7 @@
       "move": 0,
       "peak": 3,
       "weeks": 12,
-      "viewsDelta": 15
+      "viewsDelta": 20
     },
     {
       "pos": 4,
@@ -355,7 +355,7 @@
       "artist": "BABY FLAMESTA",
       "song": "CRIMINALS & LOCS (FEAT. DG BLUFF) OFFICIAL VIDEO",
       "title": "BABY FLAMESTA - CRIMINALS & LOCS (FEAT. DG BLUFF) OFFICIAL VIDEO",
-      "views": 8611,
+      "views": 8614,
       "url": "https://www.youtube.com/watch?v=A7fYhekJU-I",
       "thumb": "https://i.ytimg.com/vi/A7fYhekJU-I/mqdefault.jpg",
       "publishedText": "23 mar 2024",
@@ -363,7 +363,7 @@
       "move": 0,
       "peak": 7,
       "weeks": 12,
-      "viewsDelta": 15
+      "viewsDelta": 18
     },
     {
       "pos": 8,
@@ -391,7 +391,7 @@
       "artist": "88Dushane",
       "song": "BIG MONEY MOVES",
       "title": "88Dushane - BIG MONEY MOVES [Official Music Video]",
-      "views": 7734,
+      "views": 7736,
       "url": "https://www.youtube.com/watch?v=MBXLnCzPBX0",
       "thumb": "https://i.ytimg.com/vi/MBXLnCzPBX0/mqdefault.jpg",
       "publishedText": "4 lis 2023",
@@ -399,7 +399,7 @@
       "move": 0,
       "peak": 9,
       "weeks": 12,
-      "viewsDelta": 21
+      "viewsDelta": 23
     },
     {
       "pos": 10,
@@ -571,7 +571,7 @@
       "artist": "WUJA",
       "song": "TRIPLE KILL [DISS C-G/LUCKY/TONY LUGO]",
       "title": "WUJA - TRIPLE KILL [DISS C-G/LUCKY/TONY LUGO]",
-      "views": 4322,
+      "views": 4323,
       "url": "https://www.youtube.com/watch?v=ERhCZ8EvFq0",
       "thumb": "https://i.ytimg.com/vi/ERhCZ8EvFq0/mqdefault.jpg",
       "publishedText": "28 sty 2024",
@@ -579,7 +579,7 @@
       "move": 0,
       "peak": 19,
       "weeks": 12,
-      "viewsDelta": 11
+      "viewsDelta": 12
     },
     {
       "pos": 20,
@@ -589,7 +589,7 @@
       "artist": "BABY FLAMESTA",
       "song": "DLA FORMALNOŚCI (TONY LUGO DISS)",
       "title": "BABY FLAMESTA - DLA FORMALNOŚCI (TONY LUGO DISS)",
-      "views": 4029,
+      "views": 4030,
       "url": "https://www.youtube.com/watch?v=5qM3_rAl8-8",
       "thumb": "https://i.ytimg.com/vi/5qM3_rAl8-8/mqdefault.jpg",
       "publishedText": "11 lip 2024",
@@ -597,7 +597,7 @@
       "move": 0,
       "peak": 20,
       "weeks": 12,
-      "viewsDelta": 11
+      "viewsDelta": 12
     },
     {
       "pos": 21,
@@ -805,7 +805,7 @@
       "artist": "BABY FLAMESTA",
       "song": "OneTake Challenge",
       "title": "BABY FLAMESTA - OneTake Challenge",
-      "views": 2586,
+      "views": 2587,
       "url": "https://www.youtube.com/watch?v=FB7JWDz-S30",
       "thumb": "https://i.ytimg.com/vi/FB7JWDz-S30/mqdefault.jpg",
       "publishedText": "24 gru 2025",
@@ -813,7 +813,7 @@
       "move": 0,
       "peak": 32,
       "weeks": 12,
-      "viewsDelta": 15
+      "viewsDelta": 16
     },
     {
       "pos": 33,
@@ -1269,28 +1269,28 @@
     },
     {
       "pos": 8,
-      "id": "c8xBlAdCe54",
+      "id": "Ugb1857cO_w",
       "isLatest": false,
       "cancelled": false,
-      "artist": "bandodapluuh",
-      "song": "freestyle#1",
-      "title": "bandodapluuh - freestyle#1",
-      "views": 524,
-      "url": "https://www.youtube.com/watch?v=c8xBlAdCe54",
-      "thumb": "https://i.ytimg.com/vi/c8xBlAdCe54/mqdefault.jpg",
-      "publishedText": "20 gru 2025",
-      "prevPos": null,
-      "move": "new",
-      "peak": 3,
+      "artist": "ZIZI",
+      "song": "PLAYA TALK (92/BABYDASH DISS)",
+      "title": "ZIZI - PLAYA TALK (92/BABYDASH DISS)",
+      "views": 1079,
+      "url": "https://www.youtube.com/watch?v=Ugb1857cO_w",
+      "thumb": "https://i.ytimg.com/vi/Ugb1857cO_w/mqdefault.jpg",
+      "publishedText": "10 gru 2025",
+      "prevPos": 4,
+      "move": -4,
+      "peak": 1,
       "weeks": 2,
-      "viewsDelta": 25
+      "viewsDelta": 26
     }
   ],
   "artists": [
     {
       "pos": 1,
       "name": "88Dushane",
-      "views": 62733,
+      "views": 62735,
       "songs": 11,
       "bestSong": "Slowly Dying",
       "bestArtist": "88Dushane",
@@ -1300,7 +1300,7 @@
     {
       "pos": 2,
       "name": "TONY LUGO",
-      "views": 54501,
+      "views": 54506,
       "songs": 7,
       "bestSong": "MAINSTREAM (Aysha, Baby Flamesta, BibbyOG DISS)",
       "bestArtist": "TONY LUGO",
@@ -1310,7 +1310,7 @@
     {
       "pos": 3,
       "name": "BABY FLAMESTA",
-      "views": 42780,
+      "views": 42785,
       "songs": 8,
       "bestSong": "GANG SHIT NO LAME SHIT",
       "bestArtist": "BABY FLAMESTA x WUJA",
@@ -1320,7 +1320,7 @@
     {
       "pos": 4,
       "name": "WUJA",
-      "views": 31571,
+      "views": 31572,
       "songs": 7,
       "bestSong": "GANG SHIT NO LAME SHIT",
       "bestArtist": "BABY FLAMESTA x WUJA",
@@ -1340,7 +1340,7 @@
     {
       "pos": 6,
       "name": "BibbyOG",
-      "views": 16305,
+      "views": 16306,
       "songs": 9,
       "bestSong": "BULLET TIME",
       "bestArtist": "BibbyOG",
@@ -1389,7 +1389,7 @@
     }
   ],
   "totals": {
-    "views": 327923,
+    "views": 327942,
     "songs": 191
   },
   "latest": [
