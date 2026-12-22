@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T03:50:10.917Z",
+  "generatedAt": "2026-12-22T11:22:05.593Z",
   "chartDate": "2026-12-22",
   "prevDate": "2026-12-15",
   "channel": {
@@ -155,7 +155,7 @@
       "artist": "TINY SHUJ SWANFACE",
       "song": "ciągle nam mało",
       "title": "TINY SHUJ SWANFACE - ciągle nam mało",
-      "views": 925,
+      "views": 926,
       "url": "https://www.youtube.com/watch?v=MQXUotiTsWU",
       "thumb": "https://i.ytimg.com/vi/MQXUotiTsWU/mqdefault.jpg",
       "publishedText": "23 wrz 2026",
@@ -163,7 +163,7 @@
       "move": 0,
       "peak": 6,
       "weeks": 10,
-      "viewsDelta": 42
+      "viewsDelta": 43
     },
     {
       "pos": 7,
@@ -373,7 +373,7 @@
       "artist": "88Dushane",
       "song": "GO GO",
       "title": "88Dushane - GO GO [Oficial Music Video]",
-      "views": 8159,
+      "views": 8160,
       "url": "https://www.youtube.com/watch?v=xRKgD_-BJQs",
       "thumb": "https://i.ytimg.com/vi/xRKgD_-BJQs/mqdefault.jpg",
       "publishedText": "13 paź 2023",
@@ -381,7 +381,7 @@
       "move": 0,
       "peak": 8,
       "weeks": 12,
-      "viewsDelta": 6
+      "viewsDelta": 7
     },
     {
       "pos": 9,
@@ -769,7 +769,7 @@
       "artist": "BibbyOG",
       "song": "Który to w tonego strzał? (DISS TONY LUGO)",
       "title": "BibbyOG - Który to w tonego strzał? (DISS TONY LUGO)",
-      "views": 2719,
+      "views": 2720,
       "url": "https://www.youtube.com/watch?v=PNc5MgBdzfE",
       "thumb": "https://i.ytimg.com/vi/PNc5MgBdzfE/mqdefault.jpg",
       "publishedText": "10 sie 2024",
@@ -777,7 +777,7 @@
       "move": 0,
       "peak": 30,
       "weeks": 12,
-      "viewsDelta": 10
+      "viewsDelta": 11
     },
     {
       "pos": 31,
@@ -985,7 +985,7 @@
       "artist": "LILS4MURA1 OZAPPA Z4BUZA K3NZI",
       "song": "LOW",
       "title": "LILS4MURA1 OZAPPA Z4BUZA K3NZI - LOW",
-      "views": 1893,
+      "views": 1894,
       "url": "https://www.youtube.com/watch?v=LsshqES46Iw",
       "thumb": "https://i.ytimg.com/vi/LsshqES46Iw/mqdefault.jpg",
       "publishedText": "11 maj 2024",
@@ -993,7 +993,7 @@
       "move": 0,
       "peak": 42,
       "weeks": 12,
-      "viewsDelta": 3
+      "viewsDelta": 4
     },
     {
       "pos": 43,
@@ -1185,7 +1185,7 @@
       "artist": "TINY SHUJ SWANFACE",
       "song": "ciągle nam mało",
       "title": "TINY SHUJ SWANFACE - ciągle nam mało",
-      "views": 925,
+      "views": 926,
       "url": "https://www.youtube.com/watch?v=MQXUotiTsWU",
       "thumb": "https://i.ytimg.com/vi/MQXUotiTsWU/mqdefault.jpg",
       "publishedText": "23 wrz 2026",
@@ -1193,7 +1193,7 @@
       "move": 5,
       "peak": 1,
       "weeks": 7,
-      "viewsDelta": 42
+      "viewsDelta": 43
     },
     {
       "pos": 4,
@@ -1290,7 +1290,7 @@
     {
       "pos": 1,
       "name": "88Dushane",
-      "views": 62750,
+      "views": 62751,
       "songs": 11,
       "bestSong": "Slowly Dying",
       "bestArtist": "88Dushane",
@@ -1340,7 +1340,7 @@
     {
       "pos": 6,
       "name": "BibbyOG",
-      "views": 16312,
+      "views": 16313,
       "songs": 9,
       "bestSong": "BULLET TIME",
       "bestArtist": "BibbyOG",
@@ -1389,7 +1389,7 @@
     }
   ],
   "totals": {
-    "views": 328013,
+    "views": 328018,
     "songs": 191
   },
   "latest": [
