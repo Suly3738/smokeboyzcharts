@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T07:01:32.303Z",
+  "generatedAt": "2026-12-27T14:25:55.773Z",
   "chartDate": "2026-12-27",
   "prevDate": "2026-12-20",
   "channel": {
@@ -301,7 +301,7 @@
       "artist": "TONY LUGO",
       "song": "ONE SHOT ONE KILL (WUJA DISS)",
       "title": "TONY LUGO - ONE SHOT ONE KILL (WUJA DISS)",
-      "views": 11371,
+      "views": 11373,
       "url": "https://www.youtube.com/watch?v=GcFByoqlJgY",
       "thumb": "https://i.ytimg.com/vi/GcFByoqlJgY/mqdefault.jpg",
       "publishedText": "29 sty 2024",
@@ -309,7 +309,7 @@
       "move": 0,
       "peak": 4,
       "weeks": 12,
-      "viewsDelta": 23
+      "viewsDelta": 25
     },
     {
       "pos": 5,
@@ -355,7 +355,7 @@
       "artist": "BABY FLAMESTA",
       "song": "CRIMINALS & LOCS (FEAT. DG BLUFF) OFFICIAL VIDEO",
       "title": "BABY FLAMESTA - CRIMINALS & LOCS (FEAT. DG BLUFF) OFFICIAL VIDEO",
-      "views": 8635,
+      "views": 8634,
       "url": "https://www.youtube.com/watch?v=A7fYhekJU-I",
       "thumb": "https://i.ytimg.com/vi/A7fYhekJU-I/mqdefault.jpg",
       "publishedText": "23 mar 2024",
@@ -363,7 +363,7 @@
       "move": 0,
       "peak": 7,
       "weeks": 12,
-      "viewsDelta": 24
+      "viewsDelta": 23
     },
     {
       "pos": 8,
@@ -697,7 +697,7 @@
       "artist": "BibbyOG",
       "song": "DZIECIORÓB [DISS TONY LUGO]",
       "title": "BibbyOG - DZIECIORÓB [DISS TONY LUGO]",
-      "views": 3146,
+      "views": 3147,
       "url": "https://www.youtube.com/watch?v=IM1RJ_GZbww",
       "thumb": "https://i.ytimg.com/vi/IM1RJ_GZbww/mqdefault.jpg",
       "publishedText": "19 cze 2024",
@@ -705,7 +705,7 @@
       "move": 0,
       "peak": 26,
       "weeks": 12,
-      "viewsDelta": 3
+      "viewsDelta": 4
     },
     {
       "pos": 27,
@@ -877,7 +877,7 @@
       "artist": "BBBOYS (Belly Franco, Dex, Big T, Don & Rowdy)",
       "song": "Te Quiero Mucho",
       "title": "BBBOYS (Belly Franco, Dex, Big T, Don & Rowdy) - Te Quiero Mucho (Official Music Video)",
-      "views": 2283,
+      "views": 2285,
       "url": "https://www.youtube.com/watch?v=Txsb4t6nBE4",
       "thumb": "https://i.ytimg.com/vi/Txsb4t6nBE4/mqdefault.jpg",
       "publishedText": "30 sty 2026",
@@ -885,7 +885,7 @@
       "move": 0,
       "peak": 36,
       "weeks": 12,
-      "viewsDelta": 18
+      "viewsDelta": 20
     },
     {
       "pos": 37,
@@ -1179,38 +1179,38 @@
     },
     {
       "pos": 3,
-      "id": "A7fYhekJU-I",
-      "isLatest": false,
-      "cancelled": false,
-      "artist": "BABY FLAMESTA",
-      "song": "CRIMINALS & LOCS (FEAT. DG BLUFF) OFFICIAL VIDEO",
-      "title": "BABY FLAMESTA - CRIMINALS & LOCS (FEAT. DG BLUFF) OFFICIAL VIDEO",
-      "views": 8635,
-      "url": "https://www.youtube.com/watch?v=A7fYhekJU-I",
-      "thumb": "https://i.ytimg.com/vi/A7fYhekJU-I/mqdefault.jpg",
-      "publishedText": "23 mar 2024",
-      "prevPos": null,
-      "move": "new",
-      "peak": 3,
-      "weeks": 5,
-      "viewsDelta": 24
-    },
-    {
-      "pos": 4,
       "id": "GcFByoqlJgY",
       "isLatest": false,
       "cancelled": false,
       "artist": "TONY LUGO",
       "song": "ONE SHOT ONE KILL (WUJA DISS)",
       "title": "TONY LUGO - ONE SHOT ONE KILL (WUJA DISS)",
-      "views": 11371,
+      "views": 11373,
       "url": "https://www.youtube.com/watch?v=GcFByoqlJgY",
       "thumb": "https://i.ytimg.com/vi/GcFByoqlJgY/mqdefault.jpg",
       "publishedText": "29 sty 2024",
       "prevPos": 7,
-      "move": 3,
+      "move": 4,
       "peak": 2,
       "weeks": 9,
+      "viewsDelta": 25
+    },
+    {
+      "pos": 4,
+      "id": "A7fYhekJU-I",
+      "isLatest": false,
+      "cancelled": false,
+      "artist": "BABY FLAMESTA",
+      "song": "CRIMINALS & LOCS (FEAT. DG BLUFF) OFFICIAL VIDEO",
+      "title": "BABY FLAMESTA - CRIMINALS & LOCS (FEAT. DG BLUFF) OFFICIAL VIDEO",
+      "views": 8634,
+      "url": "https://www.youtube.com/watch?v=A7fYhekJU-I",
+      "thumb": "https://i.ytimg.com/vi/A7fYhekJU-I/mqdefault.jpg",
+      "publishedText": "23 mar 2024",
+      "prevPos": null,
+      "move": "new",
+      "peak": 4,
+      "weeks": 5,
       "viewsDelta": 23
     },
     {
@@ -1269,20 +1269,20 @@
     },
     {
       "pos": 8,
-      "id": "FB7JWDz-S30",
+      "id": "Txsb4t6nBE4",
       "isLatest": false,
       "cancelled": false,
-      "artist": "BABY FLAMESTA",
-      "song": "OneTake Challenge",
-      "title": "BABY FLAMESTA - OneTake Challenge",
-      "views": 2605,
-      "url": "https://www.youtube.com/watch?v=FB7JWDz-S30",
-      "thumb": "https://i.ytimg.com/vi/FB7JWDz-S30/mqdefault.jpg",
-      "publishedText": "24 gru 2025",
+      "artist": "BBBOYS (Belly Franco, Dex, Big T, Don & Rowdy)",
+      "song": "Te Quiero Mucho",
+      "title": "BBBOYS (Belly Franco, Dex, Big T, Don & Rowdy) - Te Quiero Mucho (Official Music Video)",
+      "views": 2285,
+      "url": "https://www.youtube.com/watch?v=Txsb4t6nBE4",
+      "thumb": "https://i.ytimg.com/vi/Txsb4t6nBE4/mqdefault.jpg",
+      "publishedText": "30 sty 2026",
       "prevPos": null,
       "move": "new",
-      "peak": 7,
-      "weeks": 1,
+      "peak": 4,
+      "weeks": 4,
       "viewsDelta": 20
     }
   ],
@@ -1300,7 +1300,7 @@
     {
       "pos": 2,
       "name": "TONY LUGO",
-      "views": 54605,
+      "views": 54607,
       "songs": 7,
       "bestSong": "MAINSTREAM (Aysha, Baby Flamesta, BibbyOG DISS)",
       "bestArtist": "TONY LUGO",
@@ -1310,7 +1310,7 @@
     {
       "pos": 3,
       "name": "BABY FLAMESTA",
-      "views": 42908,
+      "views": 42907,
       "songs": 8,
       "bestSong": "GANG SHIT NO LAME SHIT",
       "bestArtist": "BABY FLAMESTA x WUJA",
@@ -1340,7 +1340,7 @@
     {
       "pos": 6,
       "name": "BibbyOG",
-      "views": 16320,
+      "views": 16321,
       "songs": 9,
       "bestSong": "BULLET TIME",
       "bestArtist": "BibbyOG",
@@ -1389,7 +1389,7 @@
     }
   ],
   "totals": {
-    "views": 328577,
+    "views": 328582,
     "songs": 191
   },
   "latest": [
