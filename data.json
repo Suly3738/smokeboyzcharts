@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T03:19:02.511Z",
+  "generatedAt": "2027-01-02T11:18:33.824Z",
   "chartDate": "2027-01-02",
   "prevDate": "2026-12-26",
   "channel": {
@@ -119,7 +119,7 @@
       "artist": "ISY",
       "song": "ZAZA",
       "title": "ISY - ZAZA",
-      "views": 1225,
+      "views": 1226,
       "url": "https://www.youtube.com/watch?v=MyIL46VKAyM",
       "thumb": "https://i.ytimg.com/vi/MyIL46VKAyM/mqdefault.jpg",
       "publishedText": "19 wrz 2026",
@@ -127,7 +127,7 @@
       "move": -1,
       "peak": 3,
       "weeks": 11,
-      "viewsDelta": 0
+      "viewsDelta": 1
     },
     {
       "pos": 5,
@@ -173,7 +173,7 @@
       "artist": "txnyuchkiechkaser",
       "song": "KMS",
       "title": "txnyuchkiechkaser - KMS",
-      "views": 828,
+      "views": 829,
       "url": "https://www.youtube.com/watch?v=K_PxyMNSgo4",
       "thumb": "https://i.ytimg.com/vi/K_PxyMNSgo4/mqdefault.jpg",
       "publishedText": "1 wrz 2026",
@@ -181,7 +181,7 @@
       "move": 0,
       "peak": 5,
       "weeks": 13,
-      "viewsDelta": 20
+      "viewsDelta": 21
     },
     {
       "pos": 8,
@@ -265,7 +265,7 @@
       "artist": "BABY FLAMESTA x WUJA",
       "song": "GANG SHIT NO LAME SHIT",
       "title": "BABY FLAMESTA x WUJA - GANG SHIT NO LAME SHIT (OFFICIAL VIDEO)",
-      "views": 14073,
+      "views": 14076,
       "url": "https://www.youtube.com/watch?v=dXNQgu1agkg",
       "thumb": "https://i.ytimg.com/vi/dXNQgu1agkg/mqdefault.jpg",
       "publishedText": "26 kwi 2024",
@@ -273,7 +273,7 @@
       "move": 0,
       "peak": 2,
       "weeks": 13,
-      "viewsDelta": 59
+      "viewsDelta": 62
     },
     {
       "pos": 3,
@@ -283,7 +283,7 @@
       "artist": "TONY LUGO",
       "song": "BRZYDZI MNIE BRANŻA",
       "title": "TONY LUGO - BRZYDZI MNIE BRANŻA (official video)",
-      "views": 12810,
+      "views": 12811,
       "url": "https://www.youtube.com/watch?v=hI--EHIVO8w",
       "thumb": "https://i.ytimg.com/vi/hI--EHIVO8w/mqdefault.jpg",
       "publishedText": "18 lut 2024",
@@ -291,7 +291,7 @@
       "move": 0,
       "peak": 3,
       "weeks": 13,
-      "viewsDelta": 9
+      "viewsDelta": 10
     },
     {
       "pos": 4,
@@ -301,7 +301,7 @@
       "artist": "TONY LUGO",
       "song": "ONE SHOT ONE KILL (WUJA DISS)",
       "title": "TONY LUGO - ONE SHOT ONE KILL (WUJA DISS)",
-      "views": 11391,
+      "views": 11392,
       "url": "https://www.youtube.com/watch?v=GcFByoqlJgY",
       "thumb": "https://i.ytimg.com/vi/GcFByoqlJgY/mqdefault.jpg",
       "publishedText": "29 sty 2024",
@@ -309,7 +309,7 @@
       "move": 0,
       "peak": 4,
       "weeks": 13,
-      "viewsDelta": 21
+      "viewsDelta": 22
     },
     {
       "pos": 5,
@@ -409,7 +409,7 @@
       "artist": "TONY LUGO",
       "song": "88 (Snapmatic Video)",
       "title": "TONY LUGO - 88 (Snapmatic Video)",
-      "views": 7113,
+      "views": 7115,
       "url": "https://www.youtube.com/watch?v=Pun1oxeNjE8",
       "thumb": "https://i.ytimg.com/vi/Pun1oxeNjE8/mqdefault.jpg",
       "publishedText": "7 lut 2024",
@@ -417,7 +417,7 @@
       "move": 0,
       "peak": 10,
       "weeks": 13,
-      "viewsDelta": 30
+      "viewsDelta": 32
     },
     {
       "pos": 11,
@@ -499,7 +499,7 @@
       "artist": "BibbyOG",
       "song": "BULLET TIME",
       "title": "BibbyOG - BULLET TIME",
-      "views": 5741,
+      "views": 5742,
       "url": "https://www.youtube.com/watch?v=CdvicCIhX0o",
       "thumb": "https://i.ytimg.com/vi/CdvicCIhX0o/mqdefault.jpg",
       "publishedText": "17 cze 2024",
@@ -507,7 +507,7 @@
       "move": 0,
       "peak": 15,
       "weeks": 13,
-      "viewsDelta": 22
+      "viewsDelta": 23
     },
     {
       "pos": 16,
@@ -589,7 +589,7 @@
       "artist": "BABY FLAMESTA",
       "song": "DLA FORMALNOŚCI (TONY LUGO DISS)",
       "title": "BABY FLAMESTA - DLA FORMALNOŚCI (TONY LUGO DISS)",
-      "views": 4064,
+      "views": 4066,
       "url": "https://www.youtube.com/watch?v=5qM3_rAl8-8",
       "thumb": "https://i.ytimg.com/vi/5qM3_rAl8-8/mqdefault.jpg",
       "publishedText": "11 lip 2024",
@@ -597,7 +597,7 @@
       "move": 0,
       "peak": 20,
       "weeks": 13,
-      "viewsDelta": 22
+      "viewsDelta": 24
     },
     {
       "pos": 21,
@@ -715,7 +715,7 @@
       "artist": "BABY FLAMESTA x kathrin",
       "song": "BAD THINGS",
       "title": "BABY FLAMESTA x kathrin - BAD THINGS",
-      "views": 3014,
+      "views": 3015,
       "url": "https://www.youtube.com/watch?v=j_MO8oMt-Xo",
       "thumb": "https://i.ytimg.com/vi/j_MO8oMt-Xo/mqdefault.jpg",
       "publishedText": "22 sty 2026",
@@ -723,7 +723,7 @@
       "move": 0,
       "peak": 27,
       "weeks": 13,
-      "viewsDelta": 6
+      "viewsDelta": 7
     },
     {
       "pos": 28,
@@ -913,7 +913,7 @@
       "artist": "Drippy x Wuja",
       "song": "FRANCHISE",
       "title": "Drippy x Wuja - FRANCHISE [Oficial Music Video]",
-      "views": 2159,
+      "views": 2160,
       "url": "https://www.youtube.com/watch?v=FNXj91Sz0oY",
       "thumb": "https://i.ytimg.com/vi/FNXj91Sz0oY/mqdefault.jpg",
       "publishedText": "22 sie 2023",
@@ -921,7 +921,7 @@
       "move": 0,
       "peak": 37,
       "weeks": 13,
-      "viewsDelta": 6
+      "viewsDelta": 7
     },
     {
       "pos": 39,
@@ -1149,7 +1149,7 @@
       "artist": "BABY FLAMESTA x WUJA",
       "song": "GANG SHIT NO LAME SHIT",
       "title": "BABY FLAMESTA x WUJA - GANG SHIT NO LAME SHIT (OFFICIAL VIDEO)",
-      "views": 14073,
+      "views": 14076,
       "url": "https://www.youtube.com/watch?v=dXNQgu1agkg",
       "thumb": "https://i.ytimg.com/vi/dXNQgu1agkg/mqdefault.jpg",
       "publishedText": "26 kwi 2024",
@@ -1157,7 +1157,7 @@
       "move": 1,
       "peak": 1,
       "weeks": 11,
-      "viewsDelta": 59
+      "viewsDelta": 62
     },
     {
       "pos": 2,
@@ -1185,7 +1185,7 @@
       "artist": "TONY LUGO",
       "song": "88 (Snapmatic Video)",
       "title": "TONY LUGO - 88 (Snapmatic Video)",
-      "views": 7113,
+      "views": 7115,
       "url": "https://www.youtube.com/watch?v=Pun1oxeNjE8",
       "thumb": "https://i.ytimg.com/vi/Pun1oxeNjE8/mqdefault.jpg",
       "publishedText": "7 lut 2024",
@@ -1193,7 +1193,7 @@
       "move": "new",
       "peak": 3,
       "weeks": 6,
-      "viewsDelta": 30
+      "viewsDelta": 32
     },
     {
       "pos": 4,
@@ -1257,7 +1257,7 @@
       "artist": "BABY FLAMESTA",
       "song": "DLA FORMALNOŚCI (TONY LUGO DISS)",
       "title": "BABY FLAMESTA - DLA FORMALNOŚCI (TONY LUGO DISS)",
-      "views": 4064,
+      "views": 4066,
       "url": "https://www.youtube.com/watch?v=5qM3_rAl8-8",
       "thumb": "https://i.ytimg.com/vi/5qM3_rAl8-8/mqdefault.jpg",
       "publishedText": "11 lip 2024",
@@ -1265,7 +1265,7 @@
       "move": "new",
       "peak": 5,
       "weeks": 1,
-      "viewsDelta": 22
+      "viewsDelta": 24
     },
     {
       "pos": 8,
@@ -1275,7 +1275,7 @@
       "artist": "BibbyOG",
       "song": "BULLET TIME",
       "title": "BibbyOG - BULLET TIME",
-      "views": 5741,
+      "views": 5742,
       "url": "https://www.youtube.com/watch?v=CdvicCIhX0o",
       "thumb": "https://i.ytimg.com/vi/CdvicCIhX0o/mqdefault.jpg",
       "publishedText": "17 cze 2024",
@@ -1283,7 +1283,7 @@
       "move": "new",
       "peak": 8,
       "weeks": 1,
-      "viewsDelta": 22
+      "viewsDelta": 23
     }
   ],
   "artists": [
@@ -1300,7 +1300,7 @@
     {
       "pos": 2,
       "name": "TONY LUGO",
-      "views": 54685,
+      "views": 54689,
       "songs": 7,
       "bestSong": "MAINSTREAM (Aysha, Baby Flamesta, BibbyOG DISS)",
       "bestArtist": "TONY LUGO",
@@ -1310,7 +1310,7 @@
     {
       "pos": 3,
       "name": "BABY FLAMESTA",
-      "views": 43059,
+      "views": 43065,
       "songs": 8,
       "bestSong": "GANG SHIT NO LAME SHIT",
       "bestArtist": "BABY FLAMESTA x WUJA",
@@ -1320,7 +1320,7 @@
     {
       "pos": 4,
       "name": "WUJA",
-      "views": 31745,
+      "views": 31748,
       "songs": 7,
       "bestSong": "GANG SHIT NO LAME SHIT",
       "bestArtist": "BABY FLAMESTA x WUJA",
@@ -1340,7 +1340,7 @@
     {
       "pos": 6,
       "name": "BibbyOG",
-      "views": 16351,
+      "views": 16352,
       "songs": 9,
       "bestSong": "BULLET TIME",
       "bestArtist": "BibbyOG",
@@ -1370,7 +1370,7 @@
     {
       "pos": 9,
       "name": "PEDRO",
-      "views": 7067,
+      "views": 7068,
       "songs": 7,
       "bestSong": "DRIFT",
       "bestArtist": "PEDRO",
@@ -1389,7 +1389,7 @@
     }
   ],
   "totals": {
-    "views": 329231,
+    "views": 329248,
     "songs": 191
   },
   "latest": [
@@ -1398,14 +1398,14 @@
       "artist": "TINY SHUJ SWANFACE",
       "song": "GRAMY ZA TRIO",
       "title": "TINY SHUJ SWANFACE - GRAMY ZA TRIO",
-      "views": 401,
+      "views": 402,
       "url": "https://www.youtube.com/watch?v=LJIbzlacU9o",
       "thumb": "https://i.ytimg.com/vi/LJIbzlacU9o/mqdefault.jpg",
       "thumbLarge": "https://i.ytimg.com/vi/LJIbzlacU9o/hqdefault.jpg",
       "publishedAt": "2026-10-03T20:12:48Z",
       "publishedText": "3 paź 2026",
       "isNew": false,
-      "viewsDelta": 13
+      "viewsDelta": 14
     },
     {
       "id": "0klHc62i0sc",
