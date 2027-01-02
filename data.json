@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-01T22:08:25.521Z",
-  "chartDate": "2027-01-01",
-  "prevDate": "2026-12-25",
+  "generatedAt": "2027-01-02T03:19:02.511Z",
+  "chartDate": "2027-01-02",
+  "prevDate": "2026-12-26",
   "channel": {
     "title": "Pixa Roleplay",
     "url": "https://www.youtube.com/@PixaRoleplay"
@@ -73,7 +73,7 @@
       "move": 0,
       "peak": 1,
       "weeks": 13,
-      "viewsDelta": 17
+      "viewsDelta": 13
     },
     {
       "pos": 2,
@@ -91,7 +91,7 @@
       "move": 0,
       "peak": 2,
       "weeks": 13,
-      "viewsDelta": 3
+      "viewsDelta": 2
     },
     {
       "pos": 3,
@@ -109,7 +109,7 @@
       "move": 1,
       "peak": 3,
       "weeks": 13,
-      "viewsDelta": 7
+      "viewsDelta": 5
     },
     {
       "pos": 4,
@@ -127,7 +127,7 @@
       "move": -1,
       "peak": 3,
       "weeks": 11,
-      "viewsDelta": 2
+      "viewsDelta": 0
     },
     {
       "pos": 5,
@@ -145,7 +145,7 @@
       "move": 0,
       "peak": 4,
       "weeks": 13,
-      "viewsDelta": 7
+      "viewsDelta": 6
     },
     {
       "pos": 6,
@@ -163,7 +163,7 @@
       "move": 0,
       "peak": 6,
       "weeks": 11,
-      "viewsDelta": 22
+      "viewsDelta": 20
     },
     {
       "pos": 7,
@@ -173,7 +173,7 @@
       "artist": "txnyuchkiechkaser",
       "song": "KMS",
       "title": "txnyuchkiechkaser - KMS",
-      "views": 825,
+      "views": 828,
       "url": "https://www.youtube.com/watch?v=K_PxyMNSgo4",
       "thumb": "https://i.ytimg.com/vi/K_PxyMNSgo4/mqdefault.jpg",
       "publishedText": "1 wrz 2026",
@@ -181,7 +181,7 @@
       "move": 0,
       "peak": 5,
       "weeks": 13,
-      "viewsDelta": 18
+      "viewsDelta": 20
     },
     {
       "pos": 8,
@@ -191,7 +191,7 @@
       "artist": "bkluesatan",
       "song": "6paec",
       "title": "bkluesatan - 6paec",
-      "views": 774,
+      "views": 775,
       "url": "https://www.youtube.com/watch?v=eniF9nmftFQ",
       "thumb": "https://i.ytimg.com/vi/eniF9nmftFQ/mqdefault.jpg",
       "publishedText": "8 wrz 2026",
@@ -199,7 +199,7 @@
       "move": 0,
       "peak": 7,
       "weeks": 13,
-      "viewsDelta": 18
+      "viewsDelta": 17
     },
     {
       "pos": 9,
@@ -217,7 +217,7 @@
       "move": 0,
       "peak": 8,
       "weeks": 9,
-      "viewsDelta": 5
+      "viewsDelta": 4
     },
     {
       "pos": 10,
@@ -247,7 +247,7 @@
       "artist": "TONY LUGO",
       "song": "MAINSTREAM (Aysha, Baby Flamesta, BibbyOG DISS)",
       "title": "TONY LUGO - MAINSTREAM (Aysha, Baby Flamesta, BibbyOG DISS)",
-      "views": 14798,
+      "views": 14799,
       "url": "https://www.youtube.com/watch?v=N6ZIMdfZZmI",
       "thumb": "https://i.ytimg.com/vi/N6ZIMdfZZmI/mqdefault.jpg",
       "publishedText": "8 sie 2024",
@@ -255,7 +255,7 @@
       "move": 0,
       "peak": 1,
       "weeks": 13,
-      "viewsDelta": 20
+      "viewsDelta": 15
     },
     {
       "pos": 2,
@@ -273,7 +273,7 @@
       "move": 0,
       "peak": 2,
       "weeks": 13,
-      "viewsDelta": 69
+      "viewsDelta": 59
     },
     {
       "pos": 3,
@@ -291,7 +291,7 @@
       "move": 0,
       "peak": 3,
       "weeks": 13,
-      "viewsDelta": 14
+      "viewsDelta": 9
     },
     {
       "pos": 4,
@@ -301,7 +301,7 @@
       "artist": "TONY LUGO",
       "song": "ONE SHOT ONE KILL (WUJA DISS)",
       "title": "TONY LUGO - ONE SHOT ONE KILL (WUJA DISS)",
-      "views": 11390,
+      "views": 11391,
       "url": "https://www.youtube.com/watch?v=GcFByoqlJgY",
       "thumb": "https://i.ytimg.com/vi/GcFByoqlJgY/mqdefault.jpg",
       "publishedText": "29 sty 2024",
@@ -309,7 +309,7 @@
       "move": 0,
       "peak": 4,
       "weeks": 13,
-      "viewsDelta": 24
+      "viewsDelta": 21
     },
     {
       "pos": 5,
@@ -327,7 +327,7 @@
       "move": 0,
       "peak": 5,
       "weeks": 13,
-      "viewsDelta": 30
+      "viewsDelta": 27
     },
     {
       "pos": 6,
@@ -345,7 +345,7 @@
       "move": 0,
       "peak": 6,
       "weeks": 13,
-      "viewsDelta": 37
+      "viewsDelta": 34
     },
     {
       "pos": 7,
@@ -363,7 +363,7 @@
       "move": 0,
       "peak": 7,
       "weeks": 13,
-      "viewsDelta": 23
+      "viewsDelta": 21
     },
     {
       "pos": 8,
@@ -381,7 +381,7 @@
       "move": 0,
       "peak": 8,
       "weeks": 13,
-      "viewsDelta": 20
+      "viewsDelta": 19
     },
     {
       "pos": 9,
@@ -399,7 +399,7 @@
       "move": 0,
       "peak": 9,
       "weeks": 13,
-      "viewsDelta": 18
+      "viewsDelta": 15
     },
     {
       "pos": 10,
@@ -409,7 +409,7 @@
       "artist": "TONY LUGO",
       "song": "88 (Snapmatic Video)",
       "title": "TONY LUGO - 88 (Snapmatic Video)",
-      "views": 7110,
+      "views": 7113,
       "url": "https://www.youtube.com/watch?v=Pun1oxeNjE8",
       "thumb": "https://i.ytimg.com/vi/Pun1oxeNjE8/mqdefault.jpg",
       "publishedText": "7 lut 2024",
@@ -417,7 +417,7 @@
       "move": 0,
       "peak": 10,
       "weeks": 13,
-      "viewsDelta": 28
+      "viewsDelta": 30
     },
     {
       "pos": 11,
@@ -427,7 +427,7 @@
       "artist": "BABY FLAMESTA",
       "song": "HOOD LOYALTY",
       "title": "BABY FLAMESTA - HOOD LOYALTY",
-      "views": 7066,
+      "views": 7067,
       "url": "https://www.youtube.com/watch?v=6g0B1iUJbLY",
       "thumb": "https://i.ytimg.com/vi/6g0B1iUJbLY/mqdefault.jpg",
       "publishedText": "2 cze 2025",
@@ -471,7 +471,7 @@
       "move": 0,
       "peak": 13,
       "weeks": 13,
-      "viewsDelta": 11
+      "viewsDelta": 9
     },
     {
       "pos": 14,
@@ -489,7 +489,7 @@
       "move": 0,
       "peak": 14,
       "weeks": 13,
-      "viewsDelta": 13
+      "viewsDelta": 12
     },
     {
       "pos": 15,
@@ -499,7 +499,7 @@
       "artist": "BibbyOG",
       "song": "BULLET TIME",
       "title": "BibbyOG - BULLET TIME",
-      "views": 5740,
+      "views": 5741,
       "url": "https://www.youtube.com/watch?v=CdvicCIhX0o",
       "thumb": "https://i.ytimg.com/vi/CdvicCIhX0o/mqdefault.jpg",
       "publishedText": "17 cze 2024",
@@ -507,7 +507,7 @@
       "move": 0,
       "peak": 15,
       "weeks": 13,
-      "viewsDelta": 21
+      "viewsDelta": 22
     },
     {
       "pos": 16,
@@ -525,7 +525,7 @@
       "move": 0,
       "peak": 16,
       "weeks": 13,
-      "viewsDelta": 13
+      "viewsDelta": 10
     },
     {
       "pos": 17,
@@ -543,7 +543,7 @@
       "move": 0,
       "peak": 17,
       "weeks": 13,
-      "viewsDelta": 6
+      "viewsDelta": 5
     },
     {
       "pos": 18,
@@ -561,7 +561,7 @@
       "move": 0,
       "peak": 18,
       "weeks": 13,
-      "viewsDelta": 12
+      "viewsDelta": 8
     },
     {
       "pos": 19,
@@ -579,7 +579,7 @@
       "move": 0,
       "peak": 19,
       "weeks": 13,
-      "viewsDelta": 6
+      "viewsDelta": 5
     },
     {
       "pos": 20,
@@ -589,7 +589,7 @@
       "artist": "BABY FLAMESTA",
       "song": "DLA FORMALNOŚCI (TONY LUGO DISS)",
       "title": "BABY FLAMESTA - DLA FORMALNOŚCI (TONY LUGO DISS)",
-      "views": 4063,
+      "views": 4064,
       "url": "https://www.youtube.com/watch?v=5qM3_rAl8-8",
       "thumb": "https://i.ytimg.com/vi/5qM3_rAl8-8/mqdefault.jpg",
       "publishedText": "11 lip 2024",
@@ -615,7 +615,7 @@
       "move": 0,
       "peak": 21,
       "weeks": 13,
-      "viewsDelta": 8
+      "viewsDelta": 7
     },
     {
       "pos": 22,
@@ -651,7 +651,7 @@
       "move": 0,
       "peak": 23,
       "weeks": 13,
-      "viewsDelta": 6
+      "viewsDelta": 4
     },
     {
       "pos": 24,
@@ -705,7 +705,7 @@
       "move": 0,
       "peak": 26,
       "weeks": 13,
-      "viewsDelta": 3
+      "viewsDelta": 2
     },
     {
       "pos": 27,
@@ -723,7 +723,7 @@
       "move": 0,
       "peak": 27,
       "weeks": 13,
-      "viewsDelta": 11
+      "viewsDelta": 6
     },
     {
       "pos": 28,
@@ -777,7 +777,7 @@
       "move": 0,
       "peak": 30,
       "weeks": 13,
-      "viewsDelta": 7
+      "viewsDelta": 6
     },
     {
       "pos": 31,
@@ -795,7 +795,7 @@
       "move": 0,
       "peak": 31,
       "weeks": 13,
-      "viewsDelta": 4
+      "viewsDelta": 1
     },
     {
       "pos": 32,
@@ -813,7 +813,7 @@
       "move": 0,
       "peak": 32,
       "weeks": 13,
-      "viewsDelta": 14
+      "viewsDelta": 13
     },
     {
       "pos": 33,
@@ -827,11 +827,11 @@
       "url": "https://www.youtube.com/watch?v=ouxZnv13bN8",
       "thumb": "https://i.ytimg.com/vi/ouxZnv13bN8/mqdefault.jpg",
       "publishedText": "12 wrz 2026",
-      "prevPos": 34,
-      "move": 1,
+      "prevPos": 33,
+      "move": 0,
       "peak": 33,
       "weeks": 13,
-      "viewsDelta": 17
+      "viewsDelta": 13
     },
     {
       "pos": 34,
@@ -845,8 +845,8 @@
       "url": "https://www.youtube.com/watch?v=Pz6uIhTaHwc",
       "thumb": "https://i.ytimg.com/vi/Pz6uIhTaHwc/mqdefault.jpg",
       "publishedText": "7 mar 2024",
-      "prevPos": 33,
-      "move": -1,
+      "prevPos": 34,
+      "move": 0,
       "peak": 32,
       "weeks": 13,
       "viewsDelta": 3
@@ -885,7 +885,7 @@
       "move": 0,
       "peak": 36,
       "weeks": 13,
-      "viewsDelta": 28
+      "viewsDelta": 24
     },
     {
       "pos": 37,
@@ -903,7 +903,7 @@
       "move": 0,
       "peak": 35,
       "weeks": 13,
-      "viewsDelta": 4
+      "viewsDelta": 2
     },
     {
       "pos": 38,
@@ -913,7 +913,7 @@
       "artist": "Drippy x Wuja",
       "song": "FRANCHISE",
       "title": "Drippy x Wuja - FRANCHISE [Oficial Music Video]",
-      "views": 2158,
+      "views": 2159,
       "url": "https://www.youtube.com/watch?v=FNXj91Sz0oY",
       "thumb": "https://i.ytimg.com/vi/FNXj91Sz0oY/mqdefault.jpg",
       "publishedText": "22 sie 2023",
@@ -1093,7 +1093,7 @@
       "artist": "SCRIBBLE",
       "song": "K0K41N4",
       "title": "SCRIBBLE - K0K41N4 (Official Music Video)",
-      "views": 1688,
+      "views": 1689,
       "url": "https://www.youtube.com/watch?v=_me1SfLaZCo",
       "thumb": "https://i.ytimg.com/vi/_me1SfLaZCo/mqdefault.jpg",
       "publishedText": "1 lut 2024",
@@ -1101,7 +1101,7 @@
       "move": 0,
       "peak": 45,
       "weeks": 13,
-      "viewsDelta": 0
+      "viewsDelta": 1
     },
     {
       "pos": 49,
@@ -1119,7 +1119,7 @@
       "move": 0,
       "peak": 49,
       "weeks": 13,
-      "viewsDelta": 8
+      "viewsDelta": 7
     },
     {
       "pos": 50,
@@ -1137,7 +1137,7 @@
       "move": 0,
       "peak": 50,
       "weeks": 13,
-      "viewsDelta": 1
+      "viewsDelta": 0
     }
   ],
   "rising": [
@@ -1157,7 +1157,7 @@
       "move": 1,
       "peak": 1,
       "weeks": 11,
-      "viewsDelta": 69
+      "viewsDelta": 59
     },
     {
       "pos": 2,
@@ -1175,10 +1175,46 @@
       "move": -1,
       "peak": 1,
       "weeks": 9,
-      "viewsDelta": 37
+      "viewsDelta": 34
     },
     {
       "pos": 3,
+      "id": "Pun1oxeNjE8",
+      "isLatest": false,
+      "cancelled": false,
+      "artist": "TONY LUGO",
+      "song": "88 (Snapmatic Video)",
+      "title": "TONY LUGO - 88 (Snapmatic Video)",
+      "views": 7113,
+      "url": "https://www.youtube.com/watch?v=Pun1oxeNjE8",
+      "thumb": "https://i.ytimg.com/vi/Pun1oxeNjE8/mqdefault.jpg",
+      "publishedText": "7 lut 2024",
+      "prevPos": null,
+      "move": "new",
+      "peak": 3,
+      "weeks": 6,
+      "viewsDelta": 30
+    },
+    {
+      "pos": 4,
+      "id": "6g0B1iUJbLY",
+      "isLatest": false,
+      "cancelled": false,
+      "artist": "BABY FLAMESTA",
+      "song": "HOOD LOYALTY",
+      "title": "BABY FLAMESTA - HOOD LOYALTY",
+      "views": 7067,
+      "url": "https://www.youtube.com/watch?v=6g0B1iUJbLY",
+      "thumb": "https://i.ytimg.com/vi/6g0B1iUJbLY/mqdefault.jpg",
+      "publishedText": "2 cze 2025",
+      "prevPos": null,
+      "move": "new",
+      "peak": 4,
+      "weeks": 8,
+      "viewsDelta": 27
+    },
+    {
+      "pos": 5,
       "id": "IJXt-qAG-2Q",
       "isLatest": false,
       "cancelled": false,
@@ -1193,10 +1229,10 @@
       "move": "new",
       "peak": 2,
       "weeks": 9,
-      "viewsDelta": 30
+      "viewsDelta": 27
     },
     {
-      "pos": 4,
+      "pos": 6,
       "id": "Txsb4t6nBE4",
       "isLatest": false,
       "cancelled": false,
@@ -1211,79 +1247,43 @@
       "move": "new",
       "peak": 2,
       "weeks": 5,
-      "viewsDelta": 28
-    },
-    {
-      "pos": 5,
-      "id": "Pun1oxeNjE8",
-      "isLatest": false,
-      "cancelled": false,
-      "artist": "TONY LUGO",
-      "song": "88 (Snapmatic Video)",
-      "title": "TONY LUGO - 88 (Snapmatic Video)",
-      "views": 7110,
-      "url": "https://www.youtube.com/watch?v=Pun1oxeNjE8",
-      "thumb": "https://i.ytimg.com/vi/Pun1oxeNjE8/mqdefault.jpg",
-      "publishedText": "7 lut 2024",
-      "prevPos": null,
-      "move": "new",
-      "peak": 4,
-      "weeks": 6,
-      "viewsDelta": 28
-    },
-    {
-      "pos": 6,
-      "id": "6g0B1iUJbLY",
-      "isLatest": false,
-      "cancelled": false,
-      "artist": "BABY FLAMESTA",
-      "song": "HOOD LOYALTY",
-      "title": "BABY FLAMESTA - HOOD LOYALTY",
-      "views": 7066,
-      "url": "https://www.youtube.com/watch?v=6g0B1iUJbLY",
-      "thumb": "https://i.ytimg.com/vi/6g0B1iUJbLY/mqdefault.jpg",
-      "publishedText": "2 cze 2025",
-      "prevPos": 6,
-      "move": 0,
-      "peak": 4,
-      "weeks": 8,
-      "viewsDelta": 27
-    },
-    {
-      "pos": 7,
-      "id": "GcFByoqlJgY",
-      "isLatest": false,
-      "cancelled": false,
-      "artist": "TONY LUGO",
-      "song": "ONE SHOT ONE KILL (WUJA DISS)",
-      "title": "TONY LUGO - ONE SHOT ONE KILL (WUJA DISS)",
-      "views": 11390,
-      "url": "https://www.youtube.com/watch?v=GcFByoqlJgY",
-      "thumb": "https://i.ytimg.com/vi/GcFByoqlJgY/mqdefault.jpg",
-      "publishedText": "29 sty 2024",
-      "prevPos": 4,
-      "move": -3,
-      "peak": 2,
-      "weeks": 10,
       "viewsDelta": 24
     },
     {
-      "pos": 8,
-      "id": "A7fYhekJU-I",
+      "pos": 7,
+      "id": "5qM3_rAl8-8",
       "isLatest": false,
       "cancelled": false,
       "artist": "BABY FLAMESTA",
-      "song": "CRIMINALS & LOCS (FEAT. DG BLUFF) OFFICIAL VIDEO",
-      "title": "BABY FLAMESTA - CRIMINALS & LOCS (FEAT. DG BLUFF) OFFICIAL VIDEO",
-      "views": 8656,
-      "url": "https://www.youtube.com/watch?v=A7fYhekJU-I",
-      "thumb": "https://i.ytimg.com/vi/A7fYhekJU-I/mqdefault.jpg",
-      "publishedText": "23 mar 2024",
-      "prevPos": 5,
-      "move": -3,
-      "peak": 4,
-      "weeks": 6,
-      "viewsDelta": 23
+      "song": "DLA FORMALNOŚCI (TONY LUGO DISS)",
+      "title": "BABY FLAMESTA - DLA FORMALNOŚCI (TONY LUGO DISS)",
+      "views": 4064,
+      "url": "https://www.youtube.com/watch?v=5qM3_rAl8-8",
+      "thumb": "https://i.ytimg.com/vi/5qM3_rAl8-8/mqdefault.jpg",
+      "publishedText": "11 lip 2024",
+      "prevPos": null,
+      "move": "new",
+      "peak": 5,
+      "weeks": 1,
+      "viewsDelta": 22
+    },
+    {
+      "pos": 8,
+      "id": "CdvicCIhX0o",
+      "isLatest": false,
+      "cancelled": false,
+      "artist": "BibbyOG",
+      "song": "BULLET TIME",
+      "title": "BibbyOG - BULLET TIME",
+      "views": 5741,
+      "url": "https://www.youtube.com/watch?v=CdvicCIhX0o",
+      "thumb": "https://i.ytimg.com/vi/CdvicCIhX0o/mqdefault.jpg",
+      "publishedText": "17 cze 2024",
+      "prevPos": null,
+      "move": "new",
+      "peak": 8,
+      "weeks": 1,
+      "viewsDelta": 22
     }
   ],
   "artists": [
@@ -1300,7 +1300,7 @@
     {
       "pos": 2,
       "name": "TONY LUGO",
-      "views": 54680,
+      "views": 54685,
       "songs": 7,
       "bestSong": "MAINSTREAM (Aysha, Baby Flamesta, BibbyOG DISS)",
       "bestArtist": "TONY LUGO",
@@ -1310,7 +1310,7 @@
     {
       "pos": 3,
       "name": "BABY FLAMESTA",
-      "views": 43057,
+      "views": 43059,
       "songs": 8,
       "bestSong": "GANG SHIT NO LAME SHIT",
       "bestArtist": "BABY FLAMESTA x WUJA",
@@ -1340,7 +1340,7 @@
     {
       "pos": 6,
       "name": "BibbyOG",
-      "views": 16350,
+      "views": 16351,
       "songs": 9,
       "bestSong": "BULLET TIME",
       "bestArtist": "BibbyOG",
@@ -1389,7 +1389,7 @@
     }
   ],
   "totals": {
-    "views": 329211,
+    "views": 329231,
     "songs": 191
   },
   "latest": [
@@ -1405,7 +1405,7 @@
       "publishedAt": "2026-10-03T20:12:48Z",
       "publishedText": "3 paź 2026",
       "isNew": false,
-      "viewsDelta": 14
+      "viewsDelta": 13
     },
     {
       "id": "0klHc62i0sc",
@@ -1419,7 +1419,7 @@
       "publishedAt": "2026-10-01T19:00:09Z",
       "publishedText": "1 paź 2026",
       "isNew": false,
-      "viewsDelta": 6
+      "viewsDelta": 3
     },
     {
       "id": "wVJGtmgWihY",
@@ -1433,7 +1433,7 @@
       "publishedAt": "2026-09-30T16:30:10Z",
       "publishedText": "30 wrz 2026",
       "isNew": false,
-      "viewsDelta": 5
+      "viewsDelta": 4
     }
   ]
 }
